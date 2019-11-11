@@ -1,6 +1,7 @@
-# parKVFinder Installation Guide
+### parKVFinder Installation Guide 
+---
 
-## Linux and MacOS
+##### Linux and MacOS
 
 On the terminal, go to the directory containing **KVFinder_linux_distribution.tar.gz**. Then, follow these steps:
 
