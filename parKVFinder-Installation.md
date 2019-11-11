@@ -1,4 +1,4 @@
-### parKVFinder Installation Guide
+<p align="center">### parKVFinder Installation Guide </p>
 
 ***
 
