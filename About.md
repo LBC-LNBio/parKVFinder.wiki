@@ -1,56 +1,57 @@
 # About
 
-### upload_wiki_documentation.sh
-#!/bin/bash
 
-# Get working directory
-WD=`pwd`
-WD=${WD:: -5}
+<!--### upload_wiki_documentation.sh-->
+<!--#!/bin/bash-->
 
-# Send wiki to GitHub
-git add .
-git commit -m "Uploading wiki"
-git push
+<!--# Get working directory-->
+<!--WD=`pwd`-->
+<!--WD=${WD:: -5}-->
 
-# Create PDF
-for file in `ls`; do
+<!--# Send wiki to GitHub-->
+<!--git add .-->
+<!--git commit -m "Uploading wiki"-->
+<!--git push-->
 
-  if [[ ! $file =~ "Home.md" ]] && [[ ! $file =~ "upload_wiki_documentation.sh" ]] && [[ ! $file =~ "_Sidebar.md" ]] ; then \
+<!--# Create PDF-->
+<!--for file in `ls`; do-->
 
-    printf "> Creating PDF for $file in ${WD}/docs\n"; \
+<!--  if [[ ! $file =~ "Home.md" ]] && [[ ! $file =~ "upload_wiki_documentation.sh" ]] && [[ ! $file =~ "_Sidebar.md" ]] ; then \-->
 
-    # Remove file if it exists in docs folder
-    if [ -f "${WD}/docs/${file:: -3}.pdf" ]; then \
-      rm "${WD}/docs/${file:: -3}.pdf"; \
-    fi
-    # Create PDF in docs folder using pandoc
-    pandoc $file -o $WD/docs/${file:: -3}.pdf; \
+<!--    printf "> Creating PDF for $file in ${WD}/docs\n"; \-->
 
-    printf "\n"; \
+<!--    # Remove file if it exists in docs folder-->
+<!--    if [ -f "${WD}/docs/${file:: -3}.pdf" ]; then \-->
+<!--      rm "${WD}/docs/${file:: -3}.pdf"; \-->
+<!--    fi-->
+<!--    # Create PDF in docs folder using pandoc-->
+<!--    pandoc $file -o $WD/docs/${file:: -3}.pdf; \-->
 
-  fi
+<!--    printf "\n"; \-->
 
-  if [[ $file =~ "Home.md" ]]; then \
-    printf "> Creating README.md from $file in ${WD}\n"; \
-    cp $file ${WD}/README.md; \
-    printf "\n"; \
-  fi
+<!--  fi-->
 
-done
+<!--  if [[ $file =~ "Home.md" ]]; then \-->
+<!--    printf "> Creating README.md from $file in ${WD}\n"; \-->
+<!--    cp $file ${WD}/README.md; \-->
+<!--    printf "\n"; \-->
+<!--  fi-->
 
-# Get date for commits
-DATE=`date '+%d-%b-%Y'`
+<!--done-->
 
-# Send docs folder to GitHub
-cd ${WD}/docs
-git add .
-git commit -m "Updating documentation in ${DATE}"
-git push
-cd ${WD}/wiki
+<!--# Get date for commits-->
+<!--DATE=`date '+%d-%b-%Y'`-->
 
-# Send README.md to GitHub
-cd ${WD}
-git add README.md
-git commit -m "Updating README.md in ${DATE}"
-git push
-cd ${WD}/wiki
+<!--# Send docs folder to GitHub-->
+<!--cd ${WD}/docs-->
+<!--git add .-->
+<!--git commit -m "Updating documentation in ${DATE}"-->
+<!--git push-->
+<!--cd ${WD}/wiki-->
+
+<!--# Send README.md to GitHub-->
+<!--cd ${WD}-->
+<!--git add README.md-->
+<!--git commit -m "Updating README.md in ${DATE}"-->
+<!--git push-->
+<!--cd ${WD}/wiki-->
