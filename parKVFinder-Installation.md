@@ -1,4 +1,8 @@
-### parKVFinder Installation Guide
+<p align="justify">
+**parKVFinder Installation Guide**
+</p>
+
+---
 
 ##### Download parKVFinder source code
 
