@@ -1,6 +1,8 @@
 parKVFinder Installation Guide
 ==============================
 
+---
+
 Follow these steps to install parKVFinder software.
 
 #### Download parKVFinder source code
@@ -19,27 +21,15 @@ $ git clone https://github.com/LBC-LNBio/parKVFinder.git
 $ cd parKVFinder
 ```
 
-#### Compile parKVFinder from source
-
-On the terminal, go to the directory containing **KVFinder_linux_distribution.tar.gz**. Then, follow these steps:
-
-1) Untar *KVFinder_linux_distribution.tar.gz*.
+Compile parKVFinder from source
 ```bash
-$ tar -zxvf KVFinder_linux_distribution.tar.gz
+$ make
 ```
-2) Change working directory to KVFinder_linux folder (Note: folder will show after decompression)*.
-```bash    
-$ cd KVFinder_linux
-```
-3) Export *KVFinder_PATH* variable and add to *~/.bashrc* file.
+
+Export *KVFinder_PATH* variable and add to *~/.bashrc* file or similar configuration file.
 ```bash
 $ export KVFinder_PATH=`pwd`
 $ echo "export KVFinder_PATH=`pwd` >> ~/.bashrc
-```
-4) Recompile KVFinder.
-```bash
-$ make clean
-$ make
 ```
 
 ### PyMOL v1.8 Plug-in installation
