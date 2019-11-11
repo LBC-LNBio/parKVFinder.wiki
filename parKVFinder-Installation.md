@@ -1,7 +1,7 @@
 parKVFinder Installation Guide
-<!--==============================-->
 ------------------------------
 
+<!--==============================-->
 Follow these steps to install parKVFinder software.
 
 #### Download parKVFinder source code
