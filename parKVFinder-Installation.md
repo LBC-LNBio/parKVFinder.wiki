@@ -1,8 +1,26 @@
-### parKVFinder Installation Guide
+<p align="center">
+  <b>parKVFinder Installation Guide</b><br>
+</p>
 
-------
+---
+
+<!--### parKVFinder Installation Guide-->
 
 ##### Download parKVFinder source code
+
+Get the latest parKVFinder release from [here](https://github.com/LBC-LNBio/parKVFinder/releases). 
+
+On the terminal, go to the directory containing *parKVFinder.zip* file.
+```bash
+$ unzip parKVFinder.zip
+$ cd parKVFinder
+```
+
+Or, clone the _parKVFinder_ repository into a new directory using `git`.
+```bash
+$ git clone https://github.com/LBC-LNBio/parKVFinder.git
+$ cd parKVFinder
+```
 
 On the terminal, go to the directory containing **KVFinder_linux_distribution.tar.gz**. Then, follow these steps:
 
