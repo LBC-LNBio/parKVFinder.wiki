@@ -26,6 +26,11 @@ $ echo "export KVFinder_PATH=`pwd` >> ~/.bashrc
 ```
 
 3. Compile parKVFinder from source.
+
+Before compiling parKVFinder, check if `gcc` compiler version is equal
+or greater than 8. If not, check this
+[guide](https://github.com/LBC-LNBio/parKVFinder/wiki/gcc-Guide) to
+install earlier versions of `gcc` on Linux and macOS.
 ```bash
 $ make
 ```
