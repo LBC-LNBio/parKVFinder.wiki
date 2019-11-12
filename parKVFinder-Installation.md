@@ -1,9 +1,9 @@
-parKVFinder Installation Guide
-------------------------------
+### parKVFinder Installation Guide
+---
 
 Follow these steps to install parKVFinder software on Linux or macOS.
 
-1. Download parKVFinder source code.
+1. Download parKVFinder source code:
 
 Get the latest parKVFinder release from [here](https://github.com/LBC-LNBio/parKVFinder/releases). 
 
