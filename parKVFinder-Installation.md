@@ -2,9 +2,9 @@
 
 ---
 
-Follow these steps to install parKVFinder software on Linux or macOS.
+Follow these steps to install parKVFinder software on Linux or macOS:
 
-1. Download parKVFinder source code:
+**1.** Download parKVFinder source code.
 
 Get the latest parKVFinder release from [here](https://github.com/LBC-LNBio/parKVFinder/releases). 
 
@@ -20,13 +20,13 @@ $ git clone https://github.com/LBC-LNBio/parKVFinder.git
 $ cd parKVFinder
 ```
 
-2. Export *KVFinder_PATH* variable and add to *~/.bashrc* file or similar configuration file.
+**2.** Export *KVFinder_PATH* variable and add to *~/.bashrc* file or similar configuration file.
 ```bash
 $ export KVFinder_PATH=`pwd`
 $ echo "export KVFinder_PATH=`pwd` >> ~/.bashrc
 ```
 
-3. Compile parKVFinder from source.
+**3.** Compile parKVFinder from source.
 
 parKVFinder supports `gcc` versions later than 6. If necessary, check this
 [guide](https://github.com/LBC-LNBio/parKVFinder/wiki/gcc-Installation) to
