@@ -22,9 +22,10 @@ $ cd parKVFinder
 
 **2.** Compile parKVFinder from source.
 
-parKVFinder supports GCC versions later than 6. If necessary, check this
-[guide](https://github.com/LBC-LNBio/parKVFinder/wiki/gcc-Installation) to
-install GCC versions later than 6 on Linux and macOS.
+parKVFinder supports GCC (GNU Compiler Collection) versions later than
+6\. If necessary, check this
+[guide](https://github.com/LBC-LNBio/parKVFinder/wiki/gcc-Installation)
+to install GCC versions later than 6 on Linux and macOS.
 ```bash
 $ make
 ```
