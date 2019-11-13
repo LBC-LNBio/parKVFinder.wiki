@@ -1,5 +1,6 @@
-### GCC Installation Guide
---------------------------
+<!--### GCC Installation Guide-->
+GCC Installation Guide
+======================
 
 <!------->
 
@@ -14,8 +15,9 @@ $ gcc --version
 _parKVFinder_ supports GCC versions later than 6. Otherwise, you must
 install a newer GCC version.
 
-#### Linux
---------------------------
+<!--#### Linux-->
+Linux
+-----
 
 To install the standard available version of GCC on your operating system, type:
 ```bash
@@ -49,8 +51,8 @@ _Note:_ **X** is the version of GCC you have installed.
 
 * Replace GCC to `gcc-X` in **Makefile** within the _parKVFinder_ directory
 
-#### macOS
---------------------------
+macOS
+-----
 
 The macOS native C compiler is Clang LLVM compiler, which is not
 supported by parKVFinder.
