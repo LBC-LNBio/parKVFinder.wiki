@@ -32,5 +32,5 @@ $ make
 **3.** Export *KVFinder_PATH* variable and add to *~/.bashrc* file or similar configuration file.
 ```bash
 $ export KVFinder_PATH=`pwd`
-$ echo "export KVFinder_PATH=`pwd` >> ~/.bashrc
+$ echo "export KVFinder_PATH=`pwd`" >> ~/.bashrc
 ```
