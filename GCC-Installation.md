@@ -1,8 +1,6 @@
-<!--### GCC Installation Guide-->
+<!--GCC Installation Guide (H1)-->
 GCC Installation Guide
-======================
-
-<!------->
+=====
 
 The installation procedures for GCC (GNU Compiler Collection) are different for Linux and macOS.
 
@@ -15,7 +13,7 @@ $ gcc --version
 _parKVFinder_ supports GCC versions later than 6. Otherwise, you must
 install a newer GCC version.
 
-<!--#### Linux-->
+<!--Section Linux (H2)-->
 Linux
 -----
 
@@ -51,6 +49,7 @@ _Note:_ **X** is the version of GCC you have installed.
 
 * Replace GCC to `gcc-X` in **Makefile** within the _parKVFinder_ directory
 
+<!--Section macOS (H2)-->
 macOS
 -----
 
