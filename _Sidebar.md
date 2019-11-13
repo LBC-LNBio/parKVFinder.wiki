@@ -1,8 +1,12 @@
-**parKVFinder wiki**
+<!--**parKVFinder wiki**-->
+parKVFinder wiki
+=====
 
 * [Home](https://github.com/LBC-LNBio/parKVFinder/wiki)
 
-**Getting started with parKVFinder**
+<!--**Getting started with parKVFinder**-->
+Getting started with parKVFinder
+-----
 
 * [Download & Installation](https://github.com/LBC-LNBio/parKVFinder/wiki/parKVFinder-Installation)
   * [GCC Installation](https://github.com/LBC-LNBio/parKVFinder/wiki/GCC-Installation)
