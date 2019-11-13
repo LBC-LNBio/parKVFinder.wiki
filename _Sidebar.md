@@ -5,7 +5,7 @@
 **Getting started with parKVFinder**
 
 * [Download & Installation](https://github.com/LBC-LNBio/parKVFinder/wiki/parKVFinder-Installation)
-  * [`gcc` Installation](https://github.com/LBC-LNBio/parKVFinder/wiki/gcc-Installation)
+  * [`gcc` Installation](https://github.com/LBC-LNBio/parKVFinder/wiki/GCC-Installation)
 * [PyMOL Plug-in Installation](https://github.com/LBC-LNBio/parKVFinder/wiki/PyMOL-Plugin-Installation)
   * [PyMOL Installation](https://github.com/LBC-LNBio/parKVFinder/wiki/PyMOL-Installation)
 * [Manual](https://github.com/LBC-LNBio/parKVFinder/wiki/parKVFinder-Manual)
