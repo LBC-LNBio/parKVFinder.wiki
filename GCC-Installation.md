@@ -57,10 +57,12 @@ macOS
 The macOS native C compiler is Clang LLVM compiler, which is not
 supported by parKVFinder.
 
-First, you need to install: 
-* [_Homebrew_](https://brew.sh/) package manager; 
+First, you need to install:
+
+* [_Homebrew_](https://brew.sh/) package manager;
 * Command Line Tools (CLT) for _Xcode_ (```xcode-select --install```) or
   [_Xcode_](https://apps.apple.com/us/app/xcode/id497799835?mt=12).
+
   
 To install the standard available version of GCC on your _Homebrew_
 package manager, type:
