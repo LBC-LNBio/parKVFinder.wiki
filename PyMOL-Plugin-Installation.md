@@ -1,4 +1,4 @@
-PyMOL Plugin Installation Guide
+PyMOL Plug\-in Installation Guide
 =====
 
 [PyMOL](https://pymol.org/) is required if you wish to use parKVFinder
