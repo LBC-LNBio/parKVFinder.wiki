@@ -8,7 +8,7 @@ necessary, refer to this
 for installing PyMOL on Linux and macOS.
 
 _parKVFinder PyMOL Tools_ is available to use parKVFinder with PyMOL
-v1.8 and v2.2 or later. 
+v1.8 and v2. 
 
 However, plug-in requires the installation of the
 [toml](https://pypi.org/project/toml/) module and native python does not
@@ -17,7 +17,7 @@ have it installed. So you need to install it:
 ```bash
 # PyMOL v1.8 (python 2)
 $ pip install toml
-# PyMOL v2.2 or later (python 3)
+# PyMOL v2 (python 3)
 $ pip3 install toml
 # Through Anaconda Cloud
 $ conda install -c conda-forge toml

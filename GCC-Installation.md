@@ -2,7 +2,8 @@
 GCC Installation Guide
 =====
 
-The installation procedures for GCC (GNU Compiler Collection) are different for Linux and macOS.
+The installation procedures for GCC (GNU Compiler Collection) are
+different for Linux and macOS.
 
 First check the GCC version on your operating system.
 
