@@ -10,7 +10,7 @@ First check the GCC version on your operating system.
 $ gcc --version
 ```
 
-_parKVFinder_ supports GCC versions later than 6. Otherwise, you must
+parKVFinder supports GCC versions later than 6. Otherwise, you must
 install a newer GCC version.
 
 <!--Section Linux (H2)-->
@@ -38,7 +38,7 @@ $ sudo apt install gcc-8
 $ sudo apt install gcc-9
 ```
 
-Then, there are two possible paths to prepare GCC to compile the 
+Then, there are two possible paths to prepare GCC to compile the
 parKVFinder source code.
 
 * Create a symbolic link to your custom GCC
@@ -47,7 +47,7 @@ $ sudo ln -s /usr/bin/gcc-X /usr/local/bin/gcc
 ```
 _Note:_ **X** is the version of GCC you have installed.
 
-* Replace `gcc` to `gcc-X` in **Makefile** within the _parKVFinder_
+* Replace `gcc` to `gcc-X` in **Makefile** within the **parKVFinder**
   directory
 
 <!--Section macOS (H2)-->
@@ -86,7 +86,7 @@ $ brew install gcc@8
 $ brew install gcc@9
 ```
 
-Then, there are two possible paths to prepare GCC to compile the 
+Then, there are two possible paths to prepare GCC to compile the
 parKVFinder source code.
 
 * Create a symbolic link to your custom GCC
@@ -95,7 +95,5 @@ $ sudo ln -s /usr/local/bin/gcc-X /usr/local/bin/gcc
 ```
 _Note:_ **X** is the version of GCC you have installed.
 
-* Replace `gcc` to `gcc-X` in **Makefile** within the _parKVFinder_
+* Replace `gcc` to `gcc-X` in **Makefile** within the **parKVFinder**
   directory
-
-<div style="page-break-after: always;"></div>

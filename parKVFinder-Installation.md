@@ -7,13 +7,15 @@ Follow these steps to install parKVFinder software on Linux or macOS:
 
 Get the latest parKVFinder release from [here](https://github.com/LBC-LNBio/parKVFinder/releases). 
 
-On the terminal, go to the directory containing *parKVFinder.zip* file.
+On the terminal, go to the directory containing **parKVFinder.zip**
+file.
 ```bash
 $ unzip parKVFinder.zip
 $ cd parKVFinder
 ```
 
-Or, clone the _parKVFinder_ repository into a new directory using `git`.
+Or, clone the [parKVFinder](https://github.com/LBC-LNBio/parKVFinder)
+repository into a new directory using `git`.
 ```bash
 $ git clone https://github.com/LBC-LNBio/parKVFinder.git
 $ cd parKVFinder
