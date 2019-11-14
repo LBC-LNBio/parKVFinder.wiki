@@ -47,7 +47,8 @@ $ sudo ln -s /usr/bin/gcc-X /usr/local/bin/gcc
 ```
 _Note:_ **X** is the version of GCC you have installed.
 
-* Replace GCC to `gcc-X` in **Makefile** within the _parKVFinder_ directory
+* Replace `gcc` to `gcc-X` in **Makefile** within the _parKVFinder_
+  directory
 
 <!--Section macOS (H2)-->
 macOS
@@ -92,6 +93,7 @@ $ sudo ln -s /usr/local/bin/gcc-X /usr/local/bin/gcc
 ```
 _Note:_ **X** is the version of GCC you have installed.
 
-* Replace GCC to `gcc-X` in **Makefile** within the _parKVFinder_ directory
+* Replace `gcc` to `gcc-X` in **Makefile** within the _parKVFinder_
+  directory
 
 <div style="page-break-after: always;"></div>
