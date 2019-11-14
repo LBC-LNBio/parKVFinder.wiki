@@ -22,6 +22,9 @@ $ pip3 install toml
 # Through Anaconda Cloud
 $ conda install -c conda-forge toml
 ```
+_Note:_ [pip](https://pypi.org/project/pip/) or
+[Anaconda](https://www.anaconda.com/) package management system
+installation is required.
 
 Then, to install the _parKVFinder PyMOL Tools_ on PyMOL, follow these
 steps:
