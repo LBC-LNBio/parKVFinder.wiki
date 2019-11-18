@@ -71,8 +71,8 @@ package manager, type:
 $ brew install gcc
 ```
 _Note:_ check the GCC version, using `brew info gcc`, to make sure you
-have installed a version later than 6. Also, Homebrew installation will
-not override **Clang LLVM compiler** link.
+have installed a version later than 6. Also, _Homebrew_ installation
+will not override **Clang LLVM compiler** link.
 
 If the default version GCC is not later than 6, you can install directly
 any version by typing:

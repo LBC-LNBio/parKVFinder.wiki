@@ -10,17 +10,18 @@ for installing PyMOL on Linux and macOS.
 _parKVFinder PyMOL Tools_ is available to use parKVFinder with PyMOL
 v1.8 and v2. 
 
-However, plug-in requires the installation of the
-[toml](https://pypi.org/project/toml/) module and native python does not
-have it installed. So you need to install it:
+However, plug-in requires the installation of
+[toml](https://pypi.org/project/toml/) and
+[future](https://pypi.org/project/future/) modules and native python do
+not have them installed. So you need to install them:
 
 ```bash
 # PyMOL v1.8 (python 2)
-$ pip install toml
+$ pip install toml future
 # PyMOL v2 (python 3)
-$ pip3 install toml
-# Through Anaconda Cloud
-$ conda install -c conda-forge toml
+$ pip3 install toml future
+# In an conda environment via Anaconda Cloud
+$ conda install -c conda-forge toml future
 ```
 _Note:_ [pip](https://pypi.org/project/pip/) or
 [Anaconda](https://www.anaconda.com/) package management system
