@@ -55,7 +55,7 @@ _Note:_ **X** is the version of GCC you have installed.
 macOS
 -----
 
-The macOS native C compiler is Clang LLVM compiler, which is not
+The macOS native C compiler is **Clang LLVM compiler**, which is not
 supported by parKVFinder.
 
 First, you need to install:
@@ -70,11 +70,12 @@ package manager, type:
 ```bash
 $ brew install gcc
 ```
-_Note:_ check the GCC version to make sure you have installed a version
-later than 6.
+_Note:_ check the GCC version, using `brew info gcc`, to make sure you
+have installed a version later than 6. Also, Homebrew installation will
+not override **Clang LLVM compiler** link.
 
-If the default version GCC is not later than 6, you can install
-directly any later version by typing:
+If the default version GCC is not later than 6, you can install directly
+any version by typing:
 
 ```bash
 # GCC version 6
@@ -92,9 +93,13 @@ parKVFinder source code.
 
 * Create a symbolic link to your custom GCC
 ```bash
-$ sudo ln -s /usr/local/bin/gcc-X /usr/local/bin/gcc
+$ sudo ln -s $(brew --prefix)/bin/gcc-X /usr/local/bin/gcc
 ```
 _Note:_ **X** is the version of GCC you have installed.
 
 * Replace `gcc` to `gcc-X` in **Makefile** within the **parKVFinder**
   directory
+```bash
+$ sed -i -e 's/gcc/gcc-X/' Makefile
+```
+_Note:_ **X** is the version of GCC you have installed.

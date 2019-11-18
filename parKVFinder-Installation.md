@@ -31,8 +31,21 @@ for installing GCC versions later than 6 on Linux and macOS.
 $ make
 ```
 
-**3.** Export *KVFinder_PATH* variable and add to *~/.bashrc* file or similar configuration file.
+**3.** Create a symbolic link to run parKVFinder consistently.
+```bash
+$ make link
+```
+_Note:_ `make link` create a soft symbolic link for parKVFinder in your
+/usr/local/bin directory, using the following command ```sudo ln -s
+`pwd`/parKVFinder /usr/local/bin/parKVFinder```.
+
+**4.** Export *KVFinder_PATH* variable and add to *~/.bashrc* file or
+similar configuration file.
 ```bash
 $ export KVFinder_PATH=`pwd`
 $ echo "export KVFinder_PATH=`pwd`" >> ~/.bashrc
+$ source ~/.bashrc
 ```
+_Note_: Depending on the operating system, other configuration files are
+used instead of ~/.bashrc. For example, in macOS ~/.bash_profile are
+used.
