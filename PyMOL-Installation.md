@@ -128,6 +128,8 @@ $ pymol
 
 ----
 
-If the options above does not work, you can try a _Homebrew_
-installation. A brief description on how to install the open source
-PyMOL for MacOS is provided [here](https://pymolwiki.org/index.php/MAC_Install).
+If the options above does not work, you can try an installation via
+_Homebrew_ package manager. A brief description of how to install open
+source PyMOL for macOS is provided
+[here](https://pymolwiki.org/index.php/MAC_Install).
+
