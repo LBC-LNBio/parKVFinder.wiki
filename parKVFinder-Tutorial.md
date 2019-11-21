@@ -30,7 +30,7 @@ parKVFinder. Select **1FMO** on the listbox.
 
 ![](img/main_tab_1.png)
 
-To run parKVFinder with the default parameters, just press **Run
+To run parKVFinder with the default parameters, just click on **Run
 parKVFinder** button or press **Enter**.
 
 
