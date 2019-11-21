@@ -1,4 +1,4 @@
-parKVFinder Installation Guide
+parKVFinder Tutorial
 =====
 
 On this tutorial, we are going to demonstrate some features of the
