@@ -67,8 +67,16 @@ $ pymol
 macOS
 -----
 
-In macOS, PyMOL requires XQuartz installation. XQuartz installer is
-provided [here](https://www.xquartz.org/) or via [_Homebrew_]().
+In macOS, PyMOL requires XQuartz installation.
+
+Install Xquartz via
+[_Homebrew_](https://formulae.brew.sh/cask/xquartz).
+```bash 
+$ brew cask install xquartz
+```
+Or, 
+
+An XQuartz installer is provided [here](https://www.xquartz.org/).
 
 ### PyMOL 1.8
 
