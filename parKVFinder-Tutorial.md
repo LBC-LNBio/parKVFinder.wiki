@@ -18,7 +18,18 @@ your scene. The **1FMO** is a subunit of a protein kinase A and the
 
 ### Default parameters
 
-The default parameters are designed to make a whole protein prospection.
+The default parameters are designed to make a simple and fast whole
+protein prospection.
+
+On PyMOL, open **parKVFinder PyMOL Tools** under **Plugin** tab. The
+objects on the scene will be listed on the **Input PDB** listbox, on the
+**Main** tab. If not, press the **Refresh List**
+
+The **Input PDB** selection sets which object will be analyzed by
+parKVFinder. Select **1FMO** on the listbox.
+
+
+
 
 Command line interface
 -----
