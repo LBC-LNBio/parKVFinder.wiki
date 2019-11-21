@@ -126,3 +126,8 @@ $ conda install -c schrodinger pymol
 $ pymol
 ```
 
+----
+
+If the options above does not work, you can try a _Homebrew_
+installation. A brief description on how to install the open source
+PyMOL for MacOS is provided [here](https://pymolwiki.org/index.php/MAC_Install).
