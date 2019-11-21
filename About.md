@@ -8,10 +8,15 @@ The software is licensed under the terms
   details.
 
 parKVFinder and PyMOL parKVFinder Tools was developed by:
+
 - \<author 1\> (\<e-mail 1\>)
+
 - \<author 2\> (\<e-mail 2\>)
+
 - ...
+
 - \<author N\> (\<e-mail N\>) 
+
 
 \<Institution\> (\<website\>).
 
