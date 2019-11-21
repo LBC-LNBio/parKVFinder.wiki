@@ -28,7 +28,7 @@ objects on the scene will be listed on the **Input PDB** listbox, on the
 The **Input PDB** selection sets which object will be analyzed by
 parKVFinder. Select **1FMO** on the listbox.
 
-![](img/main_tab_input_PDB.png)
+![](img/main_tab_1.png)
 
 
 Command line interface
