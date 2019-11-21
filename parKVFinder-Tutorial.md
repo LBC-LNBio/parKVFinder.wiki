@@ -1,4 +1,4 @@
-parKVFinder Tutorial
+Tutorial
 =====
 
 On this tutorial, we are going to demonstrate some features of the
