@@ -29,8 +29,6 @@ The **Input PDB** selection sets which object will be analyzed by
 parKVFinder. Select **1FMO** on the listbox.
 
 
-file:///home/jvsguerra/Pictures/main_tab_input_PDB.png
-
 
 Command line interface
 -----
