@@ -45,3 +45,5 @@ steps:
    been installed.
 9. Restart PyMOL.
 10. _parKVFinder PyMOL Tools_ is ready to use.
+
+---

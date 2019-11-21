@@ -133,3 +133,4 @@ _Homebrew_ package manager. A brief description of how to install open
 source PyMOL for macOS is provided
 [here](https://pymolwiki.org/index.php/MAC_Install).
 
+---

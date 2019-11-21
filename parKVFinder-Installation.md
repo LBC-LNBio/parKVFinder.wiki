@@ -49,3 +49,5 @@ $ source ~/.bashrc
 _Note_: Depending on the operating system, other configuration files are
 used instead of ~/.bashrc. For example, in macOS ~/.bash_profile are
 used.
+
+---

@@ -18,6 +18,7 @@ parKVFinder and PyMOL parKVFinder Tools was developed by:
 If you have any further questions, inquires or if you wish to contribute
 to KVFinder, please contact us at \<e-mail\>.
 
+---
 
 <!--### upload_wiki_documentation.sh-->
 <!--#!/bin/bash-->
