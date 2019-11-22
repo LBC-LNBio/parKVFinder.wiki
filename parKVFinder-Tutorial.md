@@ -18,7 +18,7 @@ your scene. The **1FMO** is a subunit of a protein kinase A and the
 
 ![](img/pymol_1.png)
 
-\pagebreak
+<div style="page-break-after: always;"></div>
 
 ### Default parameters
 
@@ -34,14 +34,14 @@ parKVFinder. Select **1FMO** on the listbox.
 
 ![](img/main_tab_1.png)
 
-\pagebreak
+<div style="page-break-after: always;"></div>
 
 To run parKVFinder with the default parameters, just click **Run
 parKVFinder** button or press **Enter**.
 
 ![](img/main_tab_2.png)
 
-\pagebreak
+<div style="page-break-after: always;"></div>
 
 Command line interface
 -----
