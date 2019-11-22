@@ -34,14 +34,18 @@ parKVFinder. Select **1FMO** on the listbox.
 
 ![](img/main_tab_1.png)
 
-<div style="page-break-after: always;"></div>
+<div style="page-break-after: always;">
+
+</div>
 
 To run parKVFinder with the default parameters, just click **Run
 parKVFinder** button or press **Enter**.
 
 ![](img/main_tab_2.png)
 
-<div style="page-break-after: always;"></div>
+<div style="page-break-after: always;">
+
+</div>
 
 Command line interface
 -----
