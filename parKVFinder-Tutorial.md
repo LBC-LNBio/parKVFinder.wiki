@@ -18,10 +18,6 @@ your scene. The **1FMO** is a subunit of a protein kinase A and the
 
 ![](img/pymol_1.png)
 
-<div style="page-break-after: always; visibility: hidden"> 
-\pagebreak 
-</div>
-
 ### Default parameters
 
 The default parameters are designed to make a simple and fast whole
@@ -34,20 +30,12 @@ objects on the scene will be listed on the **Input PDB** listbox, on the
 The **Input PDB** selection sets which object will be analyzed by
 parKVFinder. Select **1FMO** on the listbox.
 
-![](img/main_tab_1.png)
-
-<div style="page-break-after: always; visibility: hidden"> 
-\pagebreak 
-</div>
+![](img/main_tab_1.png =200x200)
 
 To run parKVFinder with the default parameters, just click **Run
 parKVFinder** button or press **Enter**.
 
 ![](img/main_tab_2.png)
-
-<div style="page-break-after: always; visibility: hidden"> 
-\pagebreak 
-</div>
 
 After finish running, cavities PDB and results file are automatically
 loaded on **Results Visualization** tab.
