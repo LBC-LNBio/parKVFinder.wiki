@@ -35,7 +35,7 @@ parKVFinder. Select **1FMO** on the listbox.
 To run parKVFinder with the default parameters, just click **Run
 parKVFinder** button or press **Enter**.
 
-[](img/main_tab_2.png)
+![](img/main_tab_2.png)
 
 After finish running, cavities PDB and results file are automatically
 loaded on **Results Visualization** tab.
