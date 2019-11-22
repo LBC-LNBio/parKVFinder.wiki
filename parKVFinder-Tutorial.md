@@ -37,22 +37,42 @@ parKVFinder** button or press **Enter**.
 
 ![](img/main_tab_2.png)
 
-After finish running, cavities PDB is loaded into PyMOL viewer as
+After execution is complete, cavities PDB is loaded into PyMOL viewer as
 \<Output Base Name\>.KVFinder.output object and the results file is
-loaded on the **Results Visualization** tab. Also, the focus change
-automatically to **Results Visualization** tab.
+loaded on the **Results Visualization** tab. In addition, the focus
+automatically shifts to **Results Visualization** tab.
 
 ![](img/results_tab_1.png)
 
-You can select cavities on the **Volume** or **Surface Area** lists to
-highlight them on a new object named **cavities**, helping to identify.
-Also, can select cavities on the **Interface Residues** list to
-highlight the residues in contact with the cavities on a new object
-named **residues**.
+You can select cavities in the **Volume** or **Surface Area** lists to
+highlight them on a new object called **cavities**, helping to identify
+each cavity. Also, you can select cavities in the **Interface Residues**
+list to highlight the residues around the cavities on a new object named
+**residues**.
 
 ![](img/results_tab_2.png)
 
-### Change cavity ceiling
+### Changing cavity ceiling
+
+parKVFinder is all about parameter customization. One of parKVFinder's
+most powerful assets is the ability to manually set the cavity ceiling.
+parKVFinder works with a double probe system. A smaller probe, called
+Probe In, and a bigger one, called Probe Out, that defines two molecular
+surfaces with different molecular accessibility. The space left between
+these surfaces is considered cavities.
+
+Let’s show the effect of varying **Probe Out** and **Removal
+Distance** on the cavity ceiling.
+
+First, we should copy the adenosine to a new object using the following
+PyMOL commands: 
+```pymol
+select resn ADN
+create adenosine, sele
+delete sele
+```
+
+Also, 
 
 ### Exploring enclosed regions with box adjustment mode
 
