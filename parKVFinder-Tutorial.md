@@ -30,7 +30,7 @@ objects on the scene will be listed on the **Input PDB** listbox, on the
 The **Input PDB** selection sets which object will be analyzed by
 parKVFinder. Select **1FMO** on the listbox.
 
-![image](img/main_tab_1.png =200x200)
+![](img/main_tab_1.png){ width=50% }
 
 To run parKVFinder with the default parameters, just click **Run
 parKVFinder** button or press **Enter**.
