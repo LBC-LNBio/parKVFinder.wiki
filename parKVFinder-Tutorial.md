@@ -16,12 +16,12 @@ your scene. The **1FMO** is a subunit of a protein kinase A and the
 **ligs_1FMO** is an adenosine (ADN) and a peptide kinase inhibitor
 (PKI).
 
+![](img/pymol_1.png)
+
 ### Default parameters
 
 The default parameters are designed to make a simple and fast whole
 protein prospection.
-
-![](img/pymol_1.png)
 
 On PyMOL, open **parKVFinder PyMOL Tools** under **Plugin** tab. The
 objects on the scene will be listed on the **Input PDB** listbox, on the
