@@ -16,7 +16,7 @@ objects in your scene. The **1FMO** is a subunit of a protein kinase A
 and the **ligs_1FMO** is an adenosine (ADN) and a peptide kinase
 inhibitor (PKI).
 
-![](img/pymol_1.png)
+![](img/pymol_viewer_1.png)
 
 ### Default parameters
 
@@ -78,7 +78,7 @@ compare the cavity ceiling from the previous execution.
 
 ```pymol
 # Copy adenosine cavity
-select resn KAF
+select resn KAF and output.KVFinder.output
 create adnsite, sele
 delete sele
 ```
@@ -90,22 +90,21 @@ Finally, prepare the new PyMOL scene.
 color magenta, adnsite
 disable
 enable (adnsite, adenosine)
-orient adnsite
 ```
 
-<!--![](img/pymol_viewer_1.png)-->
+![](img/pymol_viewer_2.png)
 
 #### Adjusting Probe Out
 
 As mentioned above, adjusting the size of the Probe Out changes the
 level of the cavity ceiling. So let’s go back on the **Main** tab and
-change the size **Probe Out** to 8.0 Å. Run parKVFinder again. 
+change the size **Probe Out** to 6.0 Å. Run parKVFinder again. 
 
 Again, copy the adenosine cavity (KAF) to a new object (adnsitePO). 
 
 ```pymol
 # Copy new adenosine cavity
-select resn KAF and not adnsite
+select resn KAF and output.KVFinder.output
 create adnsitePO, sele
 delete sele
 ```
@@ -119,7 +118,7 @@ enable (adenosine, adnsite, adnsitePO)
 orient adnsitePO
 ```
 
-<!--![](img/pymol_viewer_2.png)-->
+![](img/pymol_viewer_3.png)
 
 Notice that increasing Probe Out, the cavity ceiling is also raised.
 
