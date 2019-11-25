@@ -67,12 +67,30 @@ Distance** on the cavity ceiling.
 First, we should copy the adenosine to a new object using the following
 PyMOL commands: 
 ```pymol
+# Copy adenosine
 select resn ADN
 create adenosine, sele
 delete sele
 ```
 
-Also, 
+Also, copy the adenosine cavity (KAF) to a new object to be able to
+compare cavity ceiling and prepare a new scene.
+
+```pymol
+# Copy adenosine cavity
+select resn KAF
+create adnsite, sele
+delete sele
+# Prepare scene
+color red, adnsite
+disable
+enable (adnsite, adenosine)
+orient adnsite
+```
+
+#### Adjusting Probe Out
+
+#### Adjusting Removal Distance
 
 ### Exploring enclosed regions with box adjustment mode
 
