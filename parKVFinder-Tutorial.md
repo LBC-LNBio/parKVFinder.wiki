@@ -21,7 +21,7 @@ inhibitor (PKI).
 ### Default parameters
 
 The default parameters are designed to make a simple and fast whole
-protein prospection.
+protein detection.
 
 On PyMOL, open **parKVFinder PyMOL Tools** under **Plugin** tab. The
 objects on the scene will be listed on the **Input PDB** listbox, on the
@@ -73,22 +73,55 @@ create adenosine, sele
 delete sele
 ```
 
-Also, copy the adenosine cavity (KAF) to a new object to be able to
-compare cavity ceiling and prepare a new scene.
+Also, copy the adenosine cavity (KAF) to a new object (adnsite) to
+compare the cavity ceiling from the previous execution.
 
 ```pymol
 # Copy adenosine cavity
 select resn KAF
 create adnsite, sele
 delete sele
-# Prepare scene
-color red, adnsite
+```
+
+Finally, prepare the new PyMOL scene.
+
+```pymol
+# Prepare PyMOL scene
+color magenta, adnsite
 disable
 enable (adnsite, adenosine)
 orient adnsite
 ```
 
+<!--![](img/pymol_viewer_1.png)-->
+
 #### Adjusting Probe Out
+
+As mentioned above, adjusting the size of the Probe Out changes the
+level of the cavity ceiling. So let’s go back on the **Main** tab and
+change the size **Probe Out** to 8.0 Å. Run parKVFinder again. 
+
+Again, copy the adenosine cavity (KAF) to a new object (adnsitePO). 
+
+```pymol
+# Copy new adenosine cavity
+select resn KAF and not adnsite
+create adnsitePO, sele
+delete sele
+```
+
+Finally, prepare the PyMOL scene.
+
+```pymol
+# Prepare PyMOL scene
+disable
+enable (adenosine, adnsite, adnsitePO)
+orient adnsitePO
+```
+
+<!--![](img/pymol_viewer_2.png)-->
+
+Notice that increasing Probe Out, the cavity ceiling is also raised.
 
 #### Adjusting Removal Distance
 
