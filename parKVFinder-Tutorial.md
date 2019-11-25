@@ -101,6 +101,8 @@ As mentioned above, adjusting the Probe Out size changes the level of
 the cavity ceiling. So let’s go back on the **Main** tab and change the
 **Probe Out** size to 8.0 Å. Run parKVFinder again.
 
+![](img/pymol_viewer_3.png)
+
 Again, copy the adenosine cavity (KAF) to a new object (adnsitePO). 
 
 ```
