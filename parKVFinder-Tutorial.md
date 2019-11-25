@@ -65,8 +65,9 @@ Let’s show the effect of varying **Probe Out** and **Removal
 Distance** on the cavity ceiling.
 
 First, we should copy the adenosine to a new object using the following
-PyMOL commands: 
-```bash
+PyMOL commands:
+
+```
 # Copy adenosine
 select resn ADN
 create adenosine, sele
@@ -76,7 +77,7 @@ delete sele
 Also, copy the adenosine cavity (KAF) to a new object (adnsite) to
 compare the cavity ceiling from the previous execution.
 
-```bash
+```
 # Copy adenosine cavity
 select resn KAF and output.KVFinder.output
 create adnsite, sele
@@ -85,7 +86,7 @@ delete sele
 
 Finally, prepare the new PyMOL scene.
 
-```bash
+```
 # Prepare PyMOL scene
 color magenta, adnsite
 disable
@@ -102,7 +103,7 @@ size **Probe Out** to 8.0 Å. Run parKVFinder again.
 
 Again, copy the adenosine cavity (KAF) to a new object (adnsitePO). 
 
-```bash
+```
 # Copy new adenosine cavity
 select resn KAF and output.KVFinder.output
 create adnsitePO, sele
@@ -111,7 +112,7 @@ delete sele
 
 Finally, prepare the PyMOL scene.
 
-```bash
+```
 # Prepare PyMOL scene
 disable
 enable (adenosine, adnsite, adnsitePO)
