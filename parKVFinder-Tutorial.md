@@ -122,7 +122,7 @@ enable (adenosine, adnsite, adnsitePO)
 
 ![](img/pymol_viewer_4.png)
 
-Note that the adenosine cavity detected with the 4 Å Probe Out(magenta)
+Note that the adenosine cavity detected with the 4 Å Probe Out (magenta)
 has a lower ceiling than that detected with the 8 Å probe (white).
 Therefore, by increasing the size of the Probe Out, the cavity ceiling
 is also raised.
