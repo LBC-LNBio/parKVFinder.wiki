@@ -133,6 +133,32 @@ Besides adjusting the Probe Out size, you can also adjust the Removal
 Distance to change the cavity ceiling. So let's go back to the **Main**
 tab and change the **Removal Distance** to 1.2 Å. Run parKVFinder again.
 
+![](img/pymol_viewer_5.png)
+
+Again, copy the adenosine cavity (KAF) to a new object (adnsitePO). 
+
+```
+# Copy new adenosine cavity
+select resn KAF and output.KVFinder.output
+create adnsiteRD, sele
+delete sele
+```
+
+Finally, prepare the PyMOL scene.
+
+```
+# Prepare PyMOL scene
+disable
+enable (adenosine, adnsite, adnsiteRD)
+```
+
+![](img/pymol_viewer_6.png)
+
+Note that the adenosine cavity detected with the 4 Å Probe Out (magenta)
+has a lower ceiling than that detected with the 8 Å probe (white).
+Therefore, by increasing the size of the Probe Out, the cavity ceiling
+is also raised.
+
 ### Exploring enclosed regions with box adjustment mode
 
 ### Ligand adjustment mode
