@@ -129,6 +129,10 @@ is also raised.
 
 #### Adjusting Removal Distance
 
+Besides adjusting the Probe Out size, you can also adjust the Removal
+Distance to change the cavity ceiling. So let's go back to the **Main**
+tab and change the **Removal Distance** to 1.2 Å. Run parKVFinder again.
+
 ### Exploring enclosed regions with box adjustment mode
 
 ### Ligand adjustment mode
