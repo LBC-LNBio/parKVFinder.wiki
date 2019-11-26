@@ -167,6 +167,7 @@ than the Probe Out adjustment for similar effects.
 
 ### Exploring enclosed regions with box adjustment mode
 
+On **Search Space** tab, 
 
 ### Ligand adjustment mode
 
