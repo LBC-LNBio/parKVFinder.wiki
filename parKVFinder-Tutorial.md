@@ -152,7 +152,7 @@ disable
 enable (adenosine, adnsite, adnsiteRD)
 ```
 
-![](img/pymol_viewer_6.png)
+<!--![](img/pymol_viewer_6.png)-->
 
 Note that the adenosine cavity detected with the 4 Å Probe Out (magenta)
 has a lower ceiling than that detected with the 8 Å probe (white).
