@@ -159,7 +159,14 @@ Note that the adenosine cavity detected with the 2.4 Å Removal Distance
 Therefore, by decreasing the Removal Distance, the cavity ceiling is
 also raised.
 
+Furthermore, changing the cavity ceiling by varying Probe Out and
+Removal Distance also affects cavity segregation.
+
+_Note_: Usually the Removal Distance adjustment is less time consuming
+than the Probe Out adjustment for similar effects.
+
 ### Exploring enclosed regions with box adjustment mode
+
 
 ### Ligand adjustment mode
 
