@@ -135,11 +135,11 @@ tab and change the **Removal Distance** to 1.2 Å. Run parKVFinder again.
 
 ![](img/pymol_viewer_5.png)
 
-Again, copy the adenosine cavity (KAF) to a new object (adnsitePO). 
+Again, copy the adenosine cavity (KAH) to a new object (adnsiteRD). 
 
 ```
 # Copy new adenosine cavity
-select resn KAF and output.KVFinder.output
+select resn KAH and output.KVFinder.output
 create adnsiteRD, sele
 delete sele
 ```
@@ -152,12 +152,12 @@ disable
 enable (adenosine, adnsite, adnsiteRD)
 ```
 
-<!--![](img/pymol_viewer_6.png)-->
+![](img/pymol_viewer_6.png)
 
-Note that the adenosine cavity detected with the 4 Å Probe Out (magenta)
-has a lower ceiling than that detected with the 8 Å probe (white).
-Therefore, by increasing the size of the Probe Out, the cavity ceiling
-is also raised.
+Note that the adenosine cavity detected with the 2.4 Å Removal Distance
+(magenta) has a lower ceiling than that detected with the 1.2 Å (white).
+Therefore, by decreasing the Removal Distance, the cavity ceiling is
+also raised.
 
 ### Exploring enclosed regions with box adjustment mode
 
