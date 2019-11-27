@@ -18,7 +18,7 @@ inhibitor (PKI).
 
 ![](img/pymol_viewer_1.png)
 
-### Default parameters
+### Whole protein detection
 
 The default parameters are designed to make a simple and fast whole
 protein detection.
@@ -52,7 +52,7 @@ list to highlight the residues around the cavities on a new object named
 
 ![](img/results_tab_2.png)
 
-### Changing cavity ceiling
+#### Changing cavity ceiling
 
 parKVFinder is all about parameter customization. One of parKVFinder's
 most powerful assets is the ability to manually set the cavity ceiling.
@@ -95,7 +95,7 @@ enable (adnsite, adenosine)
 
 ![](img/pymol_viewer_2.png)
 
-#### Adjusting Probe Out
+##### Adjusting Probe Out
 
 As mentioned above, adjusting the Probe Out size changes the level of
 the cavity ceiling. So let’s go back on the **Main** tab and change the
@@ -127,7 +127,7 @@ has a lower ceiling than that detected with the 8 Å probe (white).
 Therefore, by increasing the size of the Probe Out, the cavity ceiling
 is also raised.
 
-#### Adjusting Removal Distance
+##### Adjusting Removal Distance
 
 Besides adjusting the Probe Out size, you can also adjust the Removal
 Distance to change the cavity ceiling. So let's go back to the **Main**
@@ -167,7 +167,14 @@ than the Probe Out adjustment for similar effects.
 
 ### Exploring enclosed regions with box adjustment mode
 
+On Box Adjustment Mode, we can explore the sterred 
+
 On **Search Space** tab, 
+
+Cavity Segmentation - One of the main features of KVFinder is the
+ability to segment cavities in sub-pockets. In this tutorial we are
+going to demonstrate how to do it. For a meaningful biological example,
+please refer the the KVFinder paper.
 
 ### Ligand adjustment mode
 
