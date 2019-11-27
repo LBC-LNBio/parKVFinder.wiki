@@ -165,18 +165,15 @@ Removal Distance also affects cavity segregation.
 _Note_: Usually the Removal Distance adjustment is less time consuming
 than the Probe Out adjustment for similar effects.
 
-### Exploring enclosed regions with box adjustment mode
+### Steered detection
 
-On Box Adjustment Mode, we can explore the sterred 
+An important feature of parKVFinder is the steered detection of
+cavities. Here we illustrate two distinct methods of cavity
+segmentation.
 
-On **Search Space** tab, 
+#### Box adjustment mode
 
-Cavity Segmentation - One of the main features of KVFinder is the
-ability to segment cavities in sub-pockets. In this tutorial we are
-going to demonstrate how to do it. For a meaningful biological example,
-please refer the the KVFinder paper.
-
-### Ligand adjustment mode
+#### Ligand adjustment mode
 
 Command line interface
 -----
