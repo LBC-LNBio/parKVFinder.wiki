@@ -44,9 +44,9 @@ automatically shifts to **Results Visualization** tab.
 
 ![](img/results_tab_1.png)
 
-You can select cavities in the **Volume** or **Surface Area** lists to
+We can select cavities in the **Volume** or **Surface Area** lists to
 highlight them on a new object called **cavities**, helping to identify
-each cavity. Also, you can select cavities in the **Interface Residues**
+each cavity. Also, we can select cavities in the **Interface Residues**
 list to highlight the residues around the cavities on a new object named
 **residues**.
 
@@ -129,7 +129,7 @@ is also raised.
 
 ##### Adjusting Removal Distance
 
-Besides adjusting the Probe Out size, you can also adjust the Removal
+Besides adjusting the Probe Out size, we can also adjust the Removal
 Distance to change the cavity ceiling. So let's go back to the **Main**
 tab and change the **Removal Distance** to 1.2 Å. Run parKVFinder again.
 
@@ -168,10 +168,14 @@ than the Probe Out adjustment for similar effects.
 ### Steered detection
 
 An important feature of parKVFinder is the steered detection of
-cavities. Here we illustrate two distinct methods of cavity
-segmentation.
+cavities. We continue our tutorial illustrating two distinct methods
+of cavity segmentation.
 
 #### Box adjustment mode
+
+Box adjustment mode explores closed regions with a custom box.
+
+<!--Exploring enclosed regions with box adjustment mode-->
 
 #### Ligand adjustment mode
 
