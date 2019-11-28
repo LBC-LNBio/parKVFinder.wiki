@@ -174,7 +174,9 @@ of cavity segmentation.
 #### Box adjustment mode
 
 Box adjustment mode explores closed regions with a custom box, which can
-be drawn via GUI.
+be drawn via the GUI.
+
+On the **Search Space** tab,
 
 #### Ligand adjustment mode
 
