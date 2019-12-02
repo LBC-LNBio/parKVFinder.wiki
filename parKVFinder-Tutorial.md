@@ -131,7 +131,8 @@ is also raised.
 
 Besides adjusting the Probe Out size, we can also adjust the Removal
 Distance to change the cavity ceiling. So let's go back to the **Main**
-tab and change the **Removal Distance** to 1.2 Å. Run parKVFinder again.
+tab and change the **Removal Distance** to 1.2 Å and the size of **Probe
+Out** back to 4.0 Å. Run parKVFinder again.
 
 ![](img/pymol_viewer_5.png)
 
@@ -176,7 +177,11 @@ of cavity segmentation.
 Box adjustment mode explores closed regions with a custom box, which can
 be drawn via the GUI.
 
-On the **Search Space** tab,
+On the **Search Space** tab, select **Box Adjustment** option under
+**Search Procedure** group. This will enable a **Box Adjustment** frame,
+which handles the custom box in PyMOL viewer.
+
+![](img/search_procedure_1.png)
 
 #### Ligand adjustment mode
 
