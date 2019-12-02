@@ -183,6 +183,12 @@ which handles the custom box in PyMOL viewer.
 
 ![](img/search_procedure_1.png)
 
+Select the adenosine ligand. This can be made on the PyMOL viewer by
+clicking on the ligand structure or using `select resn ADN` PyMOL
+command. Click on **Draw Box** Button.
+
+![](img/pymol_viewer_7.png)
+
 #### Ligand adjustment mode
 
 Command line interface
