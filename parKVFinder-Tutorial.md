@@ -189,6 +189,11 @@ command. Click on **Draw Box** Button.
 
 ![](img/pymol_viewer_7.png)
 
+On the **Main** tab, change **Removal Distance** back to 2.4 Å. Run
+parKVFinder again. 
+
+![](img/pymol_viewer_8.png)
+
 #### Ligand adjustment mode
 
 Command line interface
