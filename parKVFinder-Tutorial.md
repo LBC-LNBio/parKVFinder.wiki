@@ -231,6 +231,8 @@ On the **Search Space** tab, select **Box Adjustment** option under
 **Search Procedure** group. This will disable the previous enabled **Box
 Adjustment** frame.
 
+
+
 Command line interface
 -----
 
