@@ -189,13 +189,17 @@ command. Click on **Draw Box** Button.
 
 ![](img/pymol_viewer_7.png)
 
-On the **Main** tab, change **Removal Distance** back to 2.4 Å and run
-parKVFinder again.
+On the **Main** tab, change **Removal Distance** back to 2.4 Å and rerun
+parKVFinder.
 
 ![](img/pymol_viewer_8.png)
 
 Let's segment the binding site of our target protein to evaluate the
-space occupied by a part of the ligand. On the **Search Space** tab, we  
+space occupied by a part of the ligand. On the **Search Space** tab,
+reduce **Maximum X** to 1.0 Å and click **Redraw Box**. Rerun
+parKVFinder.
+
+![](img/pymol_viewer_9.png)
 
 #### Ligand adjustment mode
 
