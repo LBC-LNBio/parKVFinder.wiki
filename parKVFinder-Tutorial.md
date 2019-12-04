@@ -220,6 +220,12 @@ Lastly, click on **Delete Box** button to delete the custom box.
 
 #### Ligand adjustment mode
 
+One last feature is to limit the search around a structure. On this last
+example, we are going to make a whole protein prospection again, but
+limiting the search space around the ligand.
+
+First, we 
+
 Command line interface
 -----
 
