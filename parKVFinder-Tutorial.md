@@ -201,13 +201,16 @@ parKVFinder.
 
 ![](img/pymol_viewer_8.png)
 
-Let's segment the binding site of our target protein to evaluate the
-space occupied by a part of the ligand. Each axis is associated with one
-color (red with X, green with Y and blue with Z). The adjustment is made
-by the arrows or directly setting the value in the entry on the **Search
-Space** tab in the **Box Adjustment** group. We can also adjust the box
-angles by the same procedure. After altering the values, just click on
-**Redraw Box** button to redraw the box object using the new values.
+Now, let's segment the binding site of our target protein to evaluate
+the space occupied by a part of the ligand. 
+
+Each axis is associated with
+one color (red with X, green with Y and blue with Z). The adjustment is
+made by the arrows or directly setting the value in the entry on the
+**Search Space** tab in the **Box Adjustment** group. We can also adjust
+the box angles by the same procedure. After altering the values, just
+click on **Redraw Box** button to redraw the box object using the new
+values.
 
 On the **Search Space** tab, reduce **Maximum X** to 1.0 Å and click
 **Redraw Box**. Rerun parKVFinder.
