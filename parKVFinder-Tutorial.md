@@ -224,12 +224,9 @@ One last feature is to limit the search around a structure. On this last
 example, we are going to make a whole protein prospection again, but
 limiting the search space around the ligand.
 
-First, on the **Search Space** tab, select **Whole Protein** option under
-**Search Procedure** group.
-
-On the **Search Space** tab, select **Box Adjustment** option under
-**Search Procedure** group. This will disable the previous enabled **Box
-Adjustment** frame.
+First, on the **Search Space** tab, select **Whole Protein** option
+under **Search Procedure** group. This will disable the previous enabled
+**Box Adjustment** frame.
 
 
 
