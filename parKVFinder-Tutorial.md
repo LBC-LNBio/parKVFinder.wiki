@@ -228,6 +228,16 @@ First, on the **Search Space** tab, select **Whole Protein** option
 under **Search Procedure** group. This will disable the previous enabled
 **Box Adjustment** frame.
 
+Still on the **Search Space** tab, click on the checkbutton **Ligand
+Adjustment**. This will enable the buttons **Refresh List** and **Upload
+Ligand**. 
+
+Click on the **Refresh List** button to display all objects on the scene
+on the **Ligand PDB** listbox. Select the adenosine on the listbox and
+reduce **Ligand Cutoff** to 3.0 Å. Run parKVFinder again.
+
+![](img/pymol_viewer_10.png)
+
 
 
 Command line interface
