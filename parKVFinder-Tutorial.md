@@ -183,8 +183,11 @@ which handles the custom box in PyMOL viewer.
 
 ![](img/search_procedure_1.png)
 
-Select the adenosine ligand. This can be made on the PyMOL viewer by
-clicking on the ligand structure or using `select resn ADN` PyMOL
+The custom box is drawn based on the (sele) object in the PyMOL
+viewer.
+
+Then, select the adenosine ligand. This can be made on the PyMOL viewer
+by clicking on the ligand structure or using `select resn ADN` PyMOL
 command. Click on **Draw Box** Button.
 
 ![](img/pymol_viewer_7.png)
@@ -195,9 +198,15 @@ parKVFinder.
 ![](img/pymol_viewer_8.png)
 
 Let's segment the binding site of our target protein to evaluate the
-space occupied by a part of the ligand. On the **Search Space** tab,
-reduce **Maximum X** to 1.0 Å and click **Redraw Box**. Rerun
-parKVFinder.
+space occupied by a part of the ligand. Each axis is associated with one
+color (red with X, green with Y and blue with Z). The adjustment is made
+by the arrows or directly setting the value in the entry on the **Search
+Space** tab in the **Box Adjustment** group. We can also adjust the box
+angles by the same procedure. After altering the values, just click on
+**Redraw Box** button to redraw the box object using the new values.
+
+On the **Search Space** tab, reduce **Maximum X** to 1.0 Å and click
+**Redraw Box**. Rerun parKVFinder.
 
 ![](img/pymol_viewer_9.png)
 
