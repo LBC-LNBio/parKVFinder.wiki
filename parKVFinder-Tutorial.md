@@ -188,7 +188,11 @@ viewer.
 
 Then, select the adenosine ligand. This can be made on the PyMOL viewer
 by clicking on the ligand structure or using `select resn ADN` PyMOL
-command. Click on **Draw Box** Button.
+command. 
+
+Click on **Draw Box** Button. This will create a custom box that limits
+the search space. It is fully customizable, but we will not change it
+for now.
 
 ![](img/pymol_viewer_7.png)
 
