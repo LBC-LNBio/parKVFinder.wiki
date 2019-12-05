@@ -293,7 +293,79 @@ To view the cavities, the cavities PDB file must be loaded into PyMOL.
 
 ![](img/cmd_pymol_viewer_1.png)
 
+There a set of options for customizing parKVFinder's command line
+execution. These options are displayed in a help menu with their default
+values when applicable.
+
 ```bash
+/home/user/parKVFinder$ parKVFinder$ parKVFinder -h
+================================================================================
+============================= parKVFinder help menu ============================
+parKVFinder (parallel KVFinder) software identifies and describes cavities in
+target biomolecular structure using a dual probe system.
+
+The description includes spatial and constitutional characterization. Spatial 
+description includes shape, volume and area. Constitutional description includes
+amino acids that form the identified cavities.
+
+Usage: parKVFinder PDB [options],
+	where PDB is a path to a target PDB file.
+
+Options:
+  -h, --help
+	  Display this help message.
+  -v, --version
+	  Display parKVFinder version.
+  --verbose
+	  Print extra information to stdout.
+
+General options:
+  -p, --parameters	[<.toml>]
+	  Define path to parameters file.
+  -d, --dictionary	[<dictionary>]
+	  Define path to a custom dictionary file.
+  -r, --resolution	<enum>		(Low)
+	  Define resolution mode. Options include: Off, Low, Medium and High.
+  -s, --step		<real>		(0.0)
+	  Define step size (grid spacing).
+  -i, --probe_in	<real>		(1.4)
+	  Define probe in size.
+  -o, --probe_out	<real>		(4.0)
+	  Define probe out size.
+  --volume_cutoff	<real>		(5.0)
+	  Define cavities volume filter.
+  --removal_distance	<real>		(2.4)
+	  Define removal distance when comparing probes surfaces.
+  -t, --template			(paramters.toml)
+	  Create a parameter file template with defined parameters in current
+	  working directory.
+
+Box adjustment options:
+  -B, --box
+	  Define a search box mode where parKVFinder will detect cavities.
+  --custom_box		[<file>]
+	  Define a custom search box based on a file containing the minimum and 
+	  maximum cartesian values of each axis in angstrom.
+  --residues_box	[<file>]
+	  Automatically set a search box based a file containing a tab-separated
+	  list of residues.
+  --padding		<real>		(3.5)
+	  Define residues box padding. Adds a length in each box direction.
+
+Surface options:
+  -S, --surface		<enum>		(VdW)
+	  Define a surface representation. Options include: SAS and VdW. SAS
+	  specifies solvent accessible surface. VdW specifies van der Waals
+	  molecular surface.
+
+Ligand options:
+  -L, --ligand		[<.pdb>]
+	  Define path to ligand PDB file.
+  --ligand_cutoff	<real>		(5.0)
+	  Define ligand radius distance cutoff.
+
+================================================================================
+================================================================================
 
 ```
 
