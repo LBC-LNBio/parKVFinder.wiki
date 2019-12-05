@@ -257,7 +257,7 @@ same parameters available in parKVFinder PyMOL Tools, except for box
 rotations in box adjustment mode.
 
 ```bash
-$ parKVFinder
+/home/user/parKVFinder$ parKVFinder
 parKVFinder (parallel KVFinder) software identifies and describes cavities in
 target biomolecular structure using a dual probe system.
 
@@ -278,10 +278,12 @@ Options:
 
 ```
 
-
+Standard execution of the command line interface only requires the PDB
+file path of the target protein. So let's repeat the execution of 1FMO
+protein with default parameters.
 
 ```bash
-
+/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb
 ```
 
 ```bash
