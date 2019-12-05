@@ -420,33 +420,32 @@ Elapsed time: 1.99 seconds
 The command line interface takes a different approach to box adjustment
 mode compared to PyMOL parKVFinder Tools. As the GUI is not available to
 drawn the custom box, the command line interface set the custom box
-based on a list of residues (residues_box) or a set of cartesian points
-(custom_box).
+based on a list of residues (residues_box) or a set of cartesian
+coordinates (custom_box).
 
 So let's execute parKVFinder using both box approaches.
 
 #### Residues box
 
-We define a list of residues in a tab-separated file, in which we
-specify the residues as the residues number and chain identifier
-separated by an underscore character (_).
+First, we need to define a list of residues in a tab-separated file, in
+which we specify the residues as the residues number and chain
+identifier separated by an underscore character (_).
 
-Then we select the residues 51E, 71E, 99E and 134E (highlighted in red)
-and write them in an example file called 1FMO.residues.KVFinder.in,
-located inside input directory.
+Considering the example file called 1FMO.residues.KVFinder.in, located
+inside input directory, we select the residues 51E, 71E, 99E and 134E
+(highlighted in red) to draw the custom box.
 
 ![](img/cmd_pymol_viewer_3.png)
 
 ```bash
 /home/user/parKVFinder$ parKVFinder$ cat input/1FMO.residues.KVFinder.in
 51_E	71_E	99_E	134_E
-
 ```
 
-So let's run parKVFinder for 1FMO protein, using a custom box based on
-this set of residues. A custom box will be drawn around the set of
-residues with a default padding, which can be changed through the option
-`--padding <real>`.
+So let's run parKVFinder for the 1FMO protein using a custom box based
+on this set of residues. A custom box will be drawn around these
+residues with a default padding, which can be changed using the
+`--padding <real>` option.
 
 ```bash
 /home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb -B --residues_box input/1FMO.residues.KVFinder.in
@@ -462,11 +461,28 @@ to draw the custom box in Box Adjustment mode.
 
 #### Cartesian box
 
+First, we need to define a tab-separated file containing the minimum and
+maximum cartesian values of each axis in the following order: Xmin,
+Xmax, Ymin, Ymax, Zmin and Zmax.
+
+Considering the example file called 1FMO.box.KVFinder.in, located inside
+input directory, to draw the custom box. 
 
 ```bash
-
+/home/user/parKVFinder$ parKVFinder$ cat input/1FMO.box.KVFinder.in
+-20.0	20.0	-20.0	20.0	-20.0	20.0
 ```
 
+So let's run parKVFinder for the 1FMO protein using a custom box based
+on this set of coordinates.
 
+```bash
+/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb -B --custom_box input/1FMO.box.KVFinder.in
+[PID 16070] Running parKVFinder for: /home/user/parKVFinder/input/1FMO.pdb
+done!
+Elapsed time: 0.42 seconds
+```
+
+![](img/cmd_pymol_viewer_5.png)
 
 ---
