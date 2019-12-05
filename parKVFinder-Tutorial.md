@@ -295,6 +295,8 @@ To view the cavities, the cavities PDB file must be loaded into PyMOL.
 
 ![](img/cmd_pymol_viewer_1.png)
 
+### Custom execution
+
 There a set of options for customizing parKVFinder's command line
 execution. These options are displayed in a help menu with their default
 values when applicable.
@@ -371,7 +373,64 @@ Ligand options:
 
 ```
 
+So let's repeat the previous analysis, but changing **Probe Out** and
+**Volume Cutoff** parameters.
+
+```bash
+/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb --probe_out 8.0 --volume_cutoff 100.0
+[PID 12089] Running parKVFinder for: /home/user/parKVFinder/input/1FMO.pdb
+done!
+Elapsed time: 1.99 seconds
+```
+
+![](img/cmd_pymol_viewer_2.png)
+
+If we set the verbose flag, extra information will be printed in stdout.
+
+```bash
+/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb --probe_out 8.0 --volume_cutoff 100.0 --verbose
+[PID 12198] Running parKVFinder for: /home/user/parKVFinder/input/1FMO.pdb
+> Setting 'dictionary_name' to default file: /home/user/parKVFinder/dictionary
+> Setting 'probe_in' to default value: 1.40
+> Setting 'removal_distance' to default value: 2.40
+> Setting 'step' (grid spacing) to 0.00.
+> Setting 'resolution' to flag: Low
+> Setting 'ligand_cutoff' to default value: 5.00
+> Chosen 'surface' representation: VdW
+> Running parKVFinder for whole biomolecular structure
+> Loading atomic dictionary file
+> Calculating grid dimensions
+> Reading PDB coordinates
+> Creating grid
+> Filling grid with probe in surface
+> Filling grid with probe out surface
+> Defining biomolecular cavities
+> Calculating volume
+> Calculating surface points
+> Calculating area
+> Retrieving residues surrounding cavities
+> Writing cavities PDB file
+> Writing results file
+done!
+Elapsed time: 1.99 seconds
+```
+
 ### Box Adjustment modes
+
+The command line interface takes a different approach to box adjustment
+mode compared to PyMOL parKVFinder Tools. As the GUI is not available to
+drawn the custom box, the command line interface set the custom box
+based on a list of residues (residues_box) or a set of cartesian points
+(custom_box).
+
+So let's execute parKVFinder using both box approaches.
+
+#### Residues box
+
+
+
+#### Cartesian box
+
 
 ```bash
 
