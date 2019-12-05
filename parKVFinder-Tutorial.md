@@ -254,7 +254,29 @@ Command line interface
 parKVFinder has a command-line interface, which can be useful for
 molecular dynamics and high-throughput analysis. It also handles the
 same parameters available in parKVFinder PyMOL Tools, except for box
-rotations in box adjustment mode. 
+rotations in box adjustment mode.
+
+```bash
+$ parKVFinder
+parKVFinder (parallel KVFinder) software identifies and describes cavities in
+target biomolecular structure using a dual probe system.
+
+The description includes spatial and constitutional characterization. Spatial 
+description includes shape, volume and area. Constitutional description includes
+amino acids that form the identified cavities.
+
+Usage: parKVFinder PDB [options],
+	where PDB is a path to a target PDB file.
+
+Options:
+  -h, --help
+	  Display this help message.
+  -v, --version
+	  Display parKVFinder version.
+  --verbose
+	  Print extra information to stdout.
+
+```
 
 
 
