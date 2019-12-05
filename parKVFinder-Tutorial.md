@@ -284,7 +284,14 @@ protein with default parameters.
 
 ```bash
 /home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb
+[PID 8504] Running parKVFinder for: /home/user/parKVFinder/input/1FMO.pdb
+done!
+Elapsed time: 0.78 seconds
 ```
+
+To view the cavities, the cavities PDB file must be loaded into PyMOL.
+
+![](img/cmd_pymol_viewer_1.png)
 
 ```bash
 
