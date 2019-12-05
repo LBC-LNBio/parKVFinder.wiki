@@ -24,11 +24,11 @@ The default parameters are designed to make a simple and fast whole
 protein detection.
 
 On PyMOL, open **parKVFinder PyMOL Tools** under **Plugin** tab. The
-objects on the scene will be listed on the **Input PDB** listbox, on the
+objects on the scene will be listed on the **Input PDB** list box, on the
 **Main** tab. If not, press the **Refresh List**
 
 The **Input PDB** selection sets which object will be analyzed by
-parKVFinder. Select **1FMO** on the listbox.
+parKVFinder. Select **1FMO** on the list box.
 
 ![](img/main_tab_1.png)
 
@@ -220,25 +220,28 @@ Lastly, click on **Delete Box** button to delete the custom box.
 
 #### Ligand adjustment mode
 
-One last feature is to limit the search around a structure. On this last
-example, we are going to make a whole protein prospection again, but
-limiting the search space around the ligand.
+A last feature is to limit the search around a structure. In this last
+example, let's do a whole protein prospection again, but limiting the
+search space around ligands.
 
 First, on the **Search Space** tab, select **Whole Protein** option
 under **Search Procedure** group. This will disable the previous enabled
 **Box Adjustment** frame.
 
-Still on the **Search Space** tab, click on the checkbutton **Ligand
+Still on the **Search Space** tab, click on the check button **Ligand
 Adjustment**. This will enable the buttons **Refresh List** and **Upload
 Ligand**. 
 
-Click on the **Refresh List** button to display all objects on the scene
-on the **Ligand PDB** listbox. Select the adenosine on the listbox and
+Click the **Refresh List** button to display all objects in the scene in
+the **Ligand PDB** list box. Select the adenosine on the list box and
 reduce **Ligand Cutoff** to 3.0 Å. Run parKVFinder again.
 
 ![](img/pymol_viewer_10.png)
 
+Now, let's shift focus to the two ligands (adenosine and PKI) in the
+ligs_1FMO object.
 
+<!--![](img/pymol_viewer_11.png)-->
 
 Command line interface
 -----
