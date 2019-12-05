@@ -278,6 +278,8 @@ Options:
 
 ```
 
+### Whole Protein detection
+
 Standard execution of the command line interface only requires the PDB
 file path of the target protein. So let's repeat the execution of 1FMO
 protein with default parameters.
@@ -368,6 +370,8 @@ Ligand options:
 ================================================================================
 
 ```
+
+### Box Adjustment modes
 
 ```bash
 
