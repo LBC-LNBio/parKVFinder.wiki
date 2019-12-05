@@ -427,7 +427,38 @@ So let's execute parKVFinder using both box approaches.
 
 #### Residues box
 
+We define a list of residues in a tab-separated file, in which we
+specify the residues as the residues number and chain identifier
+separated by an underscore character (_).
 
+Then we select the residues 51E, 71E, 99E and 134E (highlighted in red)
+and write them in an example file called 1FMO.residues.KVFinder.in,
+located inside input directory.
+
+![](img/cmd_pymol_viewer_3.png)
+
+```bash
+/home/user/parKVFinder$ parKVFinder$ cat input/1FMO.residues.KVFinder.in
+51_E	71_E	99_E	134_E
+
+```
+
+So let's run parKVFinder for 1FMO protein, using a custom box based on
+this set of residues. A custom box will be drawn around the set of
+residues with a default padding, which can be changed through the option
+`--padding <real>`.
+
+```bash
+/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb -B --residues_box input/1FMO.residues.KVFinder.in
+[PID 15230] Running parKVFinder for: /home/user/parKVFinder/input/1FMO.pdb
+done!
+Elapsed time: 0.27 seconds
+```
+
+![](img/cmd_pymol_viewer_4.png)
+
+_Note:_ This method uses the same procedure as PyMOL parKVFinder Tools
+to draw the custom box in Box Adjustment mode.
 
 #### Cartesian box
 
