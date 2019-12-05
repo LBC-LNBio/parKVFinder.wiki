@@ -241,10 +241,10 @@ reduce **Ligand Cutoff** to 3.0 Å. Run parKVFinder again.
 Now, let's shift focus to the two ligands (adenosine and PKI) in the
 ligs_1FMO object.
 
-On the **Search Space** tab, select the ligs_1FMO on the list box and
-increase **Ligand Cutoff** back to 5.0 Å. Back on the **Main** tab,
-increase **Probe Out** to 10.0 Å and reduce **Removal Distance** to 0.0
-Å. Run parKVFinder again.
+On the **Search Space** tab, select the ligs_1FMO on the **Ligand PDB**
+list box and increase **Ligand Cutoff** back to 5.0 Å. Back on the
+**Main** tab, increase **Probe Out** to 10.0 Å and reduce **Removal
+Distance** to 0.0 Å. Run parKVFinder again.
 
 ![](img/pymol_viewer_11.png)
 
