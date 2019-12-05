@@ -256,7 +256,7 @@ molecular dynamics and high-throughput analysis. It also handles the
 same parameters available in parKVFinder PyMOL Tools, except for box
 rotations in box adjustment mode.
 
-```bash
+```console
 $ parKVFinder
 parKVFinder (parallel KVFinder) software identifies and describes cavities in
 target biomolecular structure using a dual probe system.
