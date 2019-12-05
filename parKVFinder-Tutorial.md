@@ -259,7 +259,6 @@ rotations in box adjustment mode.
 ```bash
 $ parKVFinder
 ```
-
 ```console
 parKVFinder (parallel KVFinder) software identifies and describes cavities in
 target biomolecular structure using a dual probe system.
