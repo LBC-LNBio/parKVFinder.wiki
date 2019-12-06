@@ -27,11 +27,108 @@ parameters at startup of PyMOL parKVFinder Tools.
 
 ### Main tab
 
+This tab features the main parameters and file paths for customizing
+parKVFinder's detection capabilities.
 
+#### Main Options
+
+**Input PDB:**
+
+**Refresh List:**
+
+**Upload PDB:**
+
+**Output Base Name:**
+
+**Probe In:**
+
+**Probe Out:**
+
+**Volume Cutoff:**
+
+**Removal Distance:**
+
+**Step Size:**
+
+**Resolution:**
+
+**Surface Representation:**
+
+**Cavity Representation:**
+
+#### File Locations
+
+**parKVFinder:**
+
+**Dictionary:**
+
+**Output Directory:**
 
 ### Search Space tab
 
+This tab features options for customizing parKVFinder's search space.
+
+**Search Procedure:**
+
+#### Box Adjustment
+
+**Draw Box:**
+
+**Delete Box:**
+
+**Redraw Box:**
+
+**Padding:**
+
+**Minimum X:**
+
+**Maximum X:**
+
+**Minimum Y:**
+
+**Maximum Y:**
+
+**Minimum Z:**
+
+**Maximum Z:**
+
+#### Ligand Adjustment
+
+**Ligand Adjustment:**
+
+**Ligand PDB:**
+
+**Refresh List:**
+
+**Upload Ligand:**
+
+**Ligand Cutoff:**
+
 ### Results Visualization tab
+
+This tab displays parKVFinder results. 
+
+#### Information
+
+**Results File:**
+
+**Load:**
+
+**Input File:**
+
+**Ligand File:**
+
+**Output File:**
+
+**Step Size:**
+
+#### Descriptors
+
+**Volume:**
+
+**Surface Area:**
+
+**Interface Residues:**
 
 ### About tab
 
