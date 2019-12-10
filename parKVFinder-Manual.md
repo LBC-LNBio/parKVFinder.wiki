@@ -120,7 +120,12 @@ files created by parKVFinder will be saved.
 
 This tab features options for customizing parKVFinder's search space.
 
-**Search Procedure:**
+**Search Procedure:** Selects search space to be considered, Whole
+Protein or Box Adjustment options. The Whole Protein mode defines the
+search space as the target structure. The Box Adjustment mode defines
+the search space as a custom box. When selecting the Box Adjustment
+mode, a Box Adjustment frame is enabled, which allows custom box
+adjustment.
 
 #### Box Adjustment
 
@@ -134,35 +139,36 @@ Box button.
 and other box parameters (padding, minimum X, maximum X, minimum Y,
 maximum Y, minimum Z, maximum Z, angle 1 and angle 2).
 
-**Padding:**
+**Padding:** Defines padding around the selection which the box will be
+created.
 
-**Minimum X:**
+**Minimum/Maximum vertices:** These entries adjust the box size. Each
+axis is associated with a color (red with X, green with Y and blue with
+Z). The base reference of the box is the vertex where the colored edges
+meet. Minimum vertices move the edge next to the base, while maximum
+vertices control the opposite side of the edge.
 
-**Maximum X:**
+**Angle 1:** Rotates X axis.
 
-**Minimum Y:**
-
-**Maximum Y:**
-
-**Minimum Z:**
-
-**Maximum Z:**
-
-**Angle 1:**
-
-**Angle 2:**
+**Angle 2:** Rotates Z axis.
 
 #### Ligand Adjustment
 
-**Ligand Adjustment:**
+**Ligand Adjustment:** When enabled, this mode limits the search space
+around a ligand. The ligand is defined in the Ligand PDB list box, while
+the search radius is defined by the Ligand Cutoff entry.
 
-**Ligand PDB:**
+**Ligand PDB:** This list box defines which structure will be used as
+ligand in parKVFinder execution. The list is generated using molecular
+objects loaded in the PyMOL viewer.
 
-**Refresh List:**
+**Refresh List:** Refreshes the Ligand PDB list box of objects loaded in
+PyMOL viewer.
 
-**Upload Ligand:**
+**Upload Ligand:** Loads a PDB file into PyMOL viewer and automatically
+refreshes the Ligand PDB list box.
 
-**Ligand Cutoff:**
+**Ligand Cutoff:** Defines the search radius from the ligand structure.
 
 ### Results Visualization tab
 
@@ -170,29 +176,30 @@ This tab displays parKVFinder results.
 
 #### Information
 
-**Results File:**
+**Results File:** Button to select a results file to load.
 
-**Load:**
+**Load:** Loads the information from results file.
 
-**Input File:**
+**Input File:** Path to input PDB file.
 
-**Ligand File:**
+**Ligand File:** Path to ligand PDB file.
 
-**Output File:**
+**Output File:** Path to output PDB file.
 
-**Step Size:**
+**Step Size:** Results grid spacing.
 
 #### Descriptors
 
-**Volume:**
+**Volume:** Displays the calculated volume for each cavity, identified
+by a three-letter code. If the user selects a cavity, an active object
+is created in PyMOL viewer for visual inspection.
 
-**Surface Area:**
+**Surface Area:** Displays the calculated surface area for each cavity,
+identified by a three-letter code. If the user selects a cavity, an
+active object is created in PyMOL viewer for visual inspection.
 
-**Interface Residues:**
-
-### About tab
-
-
+**Interface Residues:** Displays residues around the selected cavities
+on this list on an active object in the PyMOL viewer.
 
 Command line interface
 -----
