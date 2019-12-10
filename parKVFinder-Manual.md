@@ -224,53 +224,53 @@ List of options:
 
 ### General options
 
-* -p, --parameters \<.toml\>\: Define path to parameters file. 
+* -p, --parameters \<.toml\>: Define path to parameters file. 
 
 * -d, --dictionary \<dictionary\>: Define path to a custom dictionary
   file.
 
-* -r, --resolution <enum> (Low): Define resolution mode. Options
-  include: Off, Low, Medium and High.
+* -r, --resolution <enum>: Define resolution mode. Options include: Off,
+  Low, Medium and High.
 
-* -s, --step <real> (0.0): Define step size (grid spacing).
+* -s, --step \<real\>: Define step size (grid spacing).
 
-* -i, --probe_in <real> (1.4): Define probe in size. 
+* -i, --probe_in \<real\>: Define probe in size. 
 
-* -o, --probe_out <real> (4.0): Define probe out size. 
+* -o, --probe_out \<real\>: Define probe out size. 
 
-* --volume_cutoff <real> (5.0): Define cavities volume filter.
+* --volume_cutoff \<real\>: Define cavities volume filter.
   
-* --removal_distance <real> (2.4): Define removal distance when
-  comparing probes surfaces.
+* --removal_distance \<real\>: Define removal distance when comparing
+  probes surfaces.
 
-* -t, --template (paramters.toml): Create a parameter file template with
-  defined parameters in current working directory.
+* -t, --template: Create a parameter file template (parameters.toml)
+  with defined parameters in current working directory.
 
 ### Box adjustment options 
 
 * -B, --box: Define a search box mode where parKVFinder will detect
   cavities. 
   
-* --custom_box [<file>]: Define a custom search box based on a file
+* --custom_box \<file\>: Define a custom search box based on a file
   containing the minimum and maximum cartesian values of each axis in
   angstrom. 
   
-* --residues_box [<file>]: Automatically set a search box based a file
+* --residues_box \<file\>: Automatically set a search box based a file
   containing a tab-separated list of residues. 
   
-* --padding <real> (3.5): Define residues box padding. Adds a length in
-  each box direction.
+* --padding \<real\>: Define residues box padding. Adds a length in each
+  box direction.
 
 ### Surface options
 
-* -S, --surface <enum> (VdW): Define a surface representation. Options
+* -S, --surface <enum>: Define a surface representation. Options
   include: SAS and VdW. SAS specifies solvent accessible surface. VdW
   specifies van der Waals molecular surface.
 
 ### Ligand options 
 
-* -L, --ligand [<.pdb>]: Define path to ligand PDB file. 
+* -L, --ligand \<.pdb\>: Define path to ligand PDB file. 
 
-* --ligand_cutoff <real> (5.0): Define ligand radius distance cutoff.
+* --ligand_cutoff \<real\>: Define ligand radius distance cutoff.
 
 ---
