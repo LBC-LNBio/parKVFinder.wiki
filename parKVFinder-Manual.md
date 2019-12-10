@@ -124,11 +124,15 @@ This tab features options for customizing parKVFinder's search space.
 
 #### Box Adjustment
 
-**Draw Box:**
+**Draw Box:** Creates a box around a user selection - (sele) object.
+When the box object is drawn, Draw Box button is disabled.
 
-**Delete Box:**
+**Delete Box:** Deletes the box object from PyMOL viewer and enable Draw
+Box button.
 
-**Redraw Box:**
+**Redraw Box:** Redraw box based on a user selection - (sele) object -
+and other box parameters (padding, minimum X, maximum X, minimum Y,
+maximum Y, minimum Z, maximum Z, angle 1 and angle 2).
 
 **Padding:**
 
@@ -143,6 +147,10 @@ This tab features options for customizing parKVFinder's search space.
 **Minimum Z:**
 
 **Maximum Z:**
+
+**Angle 1:**
+
+**Angle 2:**
 
 #### Ligand Adjustment
 
