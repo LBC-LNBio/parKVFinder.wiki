@@ -217,13 +217,13 @@ arguments.
 List of options: 
 
 * `-h` or `--help`: Display this help message.
-  - Usage:
+  - Usage: `parKVFinder -h` or `parKVFinder --help`
 
 * `-v` or `--version`: Display parKVFinder version.
-  - Usage:
+  - Usage: `parKVFinder -v` or `parKVFinder --version`
 
 * `--verbose`: Print extra information to stdout.
-  - Usage:
+  - Usage: `parKVFinder --verbose`
 
 ### General options
 
@@ -233,8 +233,11 @@ List of options:
 
 * `-d` or `--dictionary` \<dictionary\>: Define path to a custom
   dictionary file.
-  - Usage:
-  - Default:
+  - Usage: `parKVFinder -d <file>` 
+  or 
+  `parKVFinder --dictionary <file>`
+  - Default: Custom dictionary in parKVFinder directory (KVFinder_PATH
+    location).
 
 * `-r` or `--resolution`: Define resolution mode. Options include: Off,
   Low, Medium and High.
