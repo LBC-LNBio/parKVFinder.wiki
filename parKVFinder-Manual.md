@@ -216,61 +216,92 @@ arguments.
 
 List of options: 
 
-* -h, --help: Display this help message.
+* `-h` or `--help`: Display this help message.
+  - Usage:
 
-* -v, --version: Display parKVFinder version.
+* `-v` or `--version`: Display parKVFinder version.
+  - Usage:
 
-* --verbose: Print extra information to stdout.
+* `--verbose`: Print extra information to stdout.
+  - Usage:
 
 ### General options
 
-* -p, --parameters \<.toml\>: Define path to parameters file. 
+* `-p` or `--parameters` \<.toml\>: Define path to parameters file.
+  - Usage: `parKVFinder <.pdb> -p <.toml>` or `parKVFinder <.pdb>
+    --parameters <.toml>`
 
-* -d, --dictionary \<dictionary\>: Define path to a custom dictionary
-  file.
+* `-d` or `--dictionary` \<dictionary\>: Define path to a custom
+  dictionary file.
+  - Usage:
+  - Default:
 
-* -r, --resolution <enum>: Define resolution mode. Options include: Off,
+* `-r` or `--resolution`: Define resolution mode. Options include: Off,
   Low, Medium and High.
+  - Usage: `parKVFinder <.pdb> -r <enum>` or `parKVFinder <.pdb>
+    --resolution <enum>`
+  - Default: `Low`
 
 * -s, --step \<real\>: Define step size (grid spacing).
+  - Usage:
+  - Default:
 
-* -i, --probe_in \<real\>: Define probe in size. 
+* -i, --probe_in \<real\>: Define probe in size.
+  - Usage:
+  - Default: 
 
-* -o, --probe_out \<real\>: Define probe out size. 
+* -o, --probe_out \<real\>: Define probe out size.
+  - Usage:
+  - Default: 
 
 * --volume_cutoff \<real\>: Define cavities volume filter.
+  - Usage:
+  - Default:
   
-* --removal_distance \<real\>: Define removal distance when comparing
+* --removal_distance \<real\>: Define removal distance when comparing 
   probes surfaces.
+  - Usage:
+  - Default:
 
 * -t, --template: Create a parameter file template (parameters.toml)
   with defined parameters in current working directory.
+  - Usage:
 
 ### Box adjustment options 
 
 * -B, --box: Define a search box mode where parKVFinder will detect
-  cavities. 
+  cavities.
+  - Usage:
   
 * --custom_box \<file\>: Define a custom search box based on a file
   containing the minimum and maximum cartesian values of each axis in
-  angstrom. 
+  angstrom.
+  - Usage:
   
 * --residues_box \<file\>: Automatically set a search box based a file
-  containing a tab-separated list of residues. 
+  containing a tab-separated list of residues.
+  - Usage:
   
 * --padding \<real\>: Define residues box padding. Adds a length in each
   box direction.
+  - Usage:
+  - Default:
 
 ### Surface options
 
 * -S, --surface <enum>: Define a surface representation. Options
   include: SAS and VdW. SAS specifies solvent accessible surface. VdW
   specifies van der Waals molecular surface.
+  - Usage:
+  - Default:
 
 ### Ligand options 
 
 * -L, --ligand \<.pdb\>: Define path to ligand PDB file. 
+  - Usage:
 
 * --ligand_cutoff \<real\>: Define ligand radius distance cutoff.
+  - Usage:
+  - Default:
 
 ---
