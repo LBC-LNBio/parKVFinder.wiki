@@ -208,8 +208,11 @@ parKVFinder command line interface handles the same parameters available
 in parKVFinder PyMOL Tools, except for a different box adjustment
 treatment.
 
-**Usage:** `parKVFinder PDB [options]`, where PDB is a path to a target
-PDB file.
+**Usage:** 
+```bash 
+parKVFinder PDB [options]
+```
+where PDB is a path to a target PDB file.
 
 All customizable options are set using short and/or long command line
 arguments.
