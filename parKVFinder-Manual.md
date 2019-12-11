@@ -403,24 +403,43 @@ _Note_: The values are separated by tab.
   
 * --padding \<real\>: Define residues box padding. Adds a length in each
   box direction.
-  - Usage:
-  - Default:
+
+```bash
+# Usage 
+parKVFinder <.pdb> -B --residues_box <file> --padding <real>
+parKVFinder <.pdb> --box --residues_box <file> --padding <real>
+```
+_Default:_ `3.5`.
 
 ### Surface options
 
 * -S, --surface <enum>: Define a surface representation. Options
   include: SAS and VdW. SAS specifies solvent accessible surface. VdW
   specifies van der Waals molecular surface.
-  - Usage:
-  - Default:
+
+```bash
+# Usage 
+parKVFinder <.pdb> -S <enum>
+parKVFinder <.pdb> --surface <enum>
+```
+_Default:_ `VdW`.
 
 ### Ligand options 
 
 * -L, --ligand \<.pdb\>: Define path to ligand PDB file. 
-  - Usage:
+
+```bash
+# Usage 
+parKVFinder <.pdb> -L <.pdb>
+parKVFinder <.pdb> --ligand <.pdb>
+```
 
 * --ligand_cutoff \<real\>: Define ligand radius distance cutoff.
-  - Usage:
-  - Default:
+```bash
+# Usage 
+parKVFinder <.pdb> -L <.pdb> --ligand_cutoff <real>
+parKVFinder <.pdb> --ligand <.pdb> --ligand_cutoff <real>
+```
+_Default:_ `5.0`.
 
 ---
