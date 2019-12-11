@@ -217,13 +217,24 @@ arguments.
 List of options: 
 
 * `-h` or `--help`: Display this help message.
-  - Usage: `parKVFinder -h` or `parKVFinder --help`
+
+```bash
+# Usage 
+parKVFinder -h
+parKVFinder --help
+``` 
 
 * `-v` or `--version`: Display parKVFinder version.
-  - Usage: `parKVFinder -v` or `parKVFinder --version`
+```bash
+# Usage  
+parKVFinder -v
+parKVFinder --version
+``` 
 
 * `--verbose`: Print extra information to stdout.
-  - Usage: `parKVFinder --verbose`
+```bash 
+parKVFinder <.pdb> --verbose
+```
 
 ### General options
 
