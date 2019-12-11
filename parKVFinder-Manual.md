@@ -252,17 +252,23 @@ parKVFinder <.pdb> --parameters <.toml>
 * `-d` or `--dictionary` \<dictionary\>: Define path to a custom
   dictionary file. 
   
-```bash 
-parKVFinder -d <file> 
-parKVFinder --dictionary <file>
+```bash
+# Usage 
+parKVFinder <.pdb> -d <file> 
+parKVFinder <.pdb> --dictionary <file>
 ```
-_Default:_ dictionary in parKVFinder directory (KVFinder_PATH location).
+_Default:_ dictionary file in parKVFinder directory (KVFinder_PATH
+location).
 
 * `-r` or `--resolution`: Define resolution mode. Options include: Off,
   Low, Medium and High.
-  - Usage: `parKVFinder <.pdb> -r <enum>` or `parKVFinder <.pdb>
-    --resolution <enum>`
-  - Default: `Low`
+
+```bash
+# Usage 
+parKVFinder <.pdb> -r <enum>
+parKVFinder <.pdb> --resolution <enum>
+```
+_Default:_ `Low`.
 
 * -s, --step \<real\>: Define step size (grid spacing).
   - Usage:
