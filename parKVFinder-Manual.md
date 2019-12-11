@@ -234,12 +234,9 @@ List of options:
 * `-d` or `--dictionary` \<dictionary\>: Define path to a custom 
   dictionary file.
 
-  `parKVFinder -d <file>` 
-  or 
-  `parKVFinder --dictionary <file>`
+  > `parKVFinder -d <file>` or `parKVFinder --dictionary <file>`
 
-  - Default: dictionary in parKVFinder directory (KVFinder_PATH
-    location).
+_Default:_ dictionary in parKVFinder directory (KVFinder_PATH location).
 
 * `-r` or `--resolution`: Define resolution mode. Options include: Off,
   Low, Medium and High.
