@@ -245,10 +245,9 @@ parKVFinder <.pdb> --verbose
 * `-p` or `--parameters` \<.toml\>: Define path to parameters file.
 ```bash
 # Usage
-parKVFinder <.pdb> --verbose
+parKVFinder <.pdb> -p <.toml>
+parKVFinder <.pdb> --parameters <.toml>
 ```
-  - Usage: `parKVFinder <.pdb> -p <.toml>` or `parKVFinder <.pdb>
-    --parameters <.toml>`
 
 * `-d` or `--dictionary` \<dictionary\>: Define path to a custom
   dictionary file. 
