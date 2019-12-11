@@ -231,12 +231,14 @@ List of options:
   - Usage: `parKVFinder <.pdb> -p <.toml>` or `parKVFinder <.pdb>
     --parameters <.toml>`
 
-* `-d` or `--dictionary` \<dictionary\>: Define path to a custom
+* `-d` or `--dictionary` \<dictionary\>: Define path to a custom 
   dictionary file.
-  - Usage: `parKVFinder -d <file>` 
+
+  `parKVFinder -d <file>` 
   or 
   `parKVFinder --dictionary <file>`
-  - Default: Custom dictionary in parKVFinder directory (KVFinder_PATH
+
+  - Default: dictionary in parKVFinder directory (KVFinder_PATH
     location).
 
 * `-r` or `--resolution`: Define resolution mode. Options include: Off,
