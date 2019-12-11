@@ -212,7 +212,7 @@ treatment.
 # Usage
 parKVFinder <.pdb> [options]
 ```
-where PDB is a path to a target PDB file.
+where <.pdb> is a path to a target PDB file.
 
 All customizable options are set using short and/or long command line
 arguments.
@@ -235,13 +235,18 @@ parKVFinder --version
 ``` 
 
 * `--verbose`: Print extra information to stdout.
-```bash 
+```bash
+# Usage
 parKVFinder <.pdb> --verbose
 ```
 
 ### General options
 
 * `-p` or `--parameters` \<.toml\>: Define path to parameters file.
+```bash
+# Usage
+parKVFinder <.pdb> --verbose
+```
   - Usage: `parKVFinder <.pdb> -p <.toml>` or `parKVFinder <.pdb>
     --parameters <.toml>`
 

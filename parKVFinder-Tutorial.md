@@ -265,7 +265,7 @@ The description includes spatial and constitutional characterization. Spatial
 description includes shape, volume and area. Constitutional description includes
 amino acids that form the identified cavities.
 
-Usage: parKVFinder PDB [options],
+Usage: parKVFinder <.pdb> [options],
 	where PDB is a path to a target PDB file.
 
 Options:
@@ -312,7 +312,7 @@ The description includes spatial and constitutional characterization. Spatial
 description includes shape, volume and area. Constitutional description includes
 amino acids that form the identified cavities.
 
-Usage: parKVFinder PDB [options],
+Usage: parKVFinder <.pdb> [options],
 	where PDB is a path to a target PDB file.
 
 Options:
