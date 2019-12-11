@@ -242,15 +242,16 @@ parKVFinder <.pdb> --verbose
 
 ### General options
 
-* `-p` or `--parameters` \<.toml\>: Define path to parameters file.
+* `-p <.toml>` or `--parameters <.toml>`: Define path to parameters
+  file.
 ```bash
 # Usage
 parKVFinder <.pdb> -p <.toml>
 parKVFinder <.pdb> --parameters <.toml>
 ```
 
-* `-d` or `--dictionary` \<dictionary\>: Define path to a custom
-  dictionary file. 
+* `-d <file>` or `--dictionary <file>`: Define path to a custom
+  dictionary file.
   
 ```bash
 # Usage 
@@ -287,8 +288,8 @@ AL      2.00
 --------------------------------------------------------------------------------
 ```
 
-* `-r` or `--resolution`: Define resolution mode. Options include: Off,
-  Low, Medium and High.
+* `-r <enum>` or `--resolution <enum>`: Define resolution mode. Options
+  include: Off, Low, Medium and High.
 
 ```bash
 # Usage 
@@ -297,7 +298,7 @@ parKVFinder <.pdb> --resolution <enum>
 ```
 _Default:_ `Low`.
 
-* -s, --step \<real\>: Define step size (grid spacing).
+* `-s <real>` or `--step <real>`: Define step size (grid spacing).
 
 ```bash
 # Usage 
@@ -305,7 +306,7 @@ parKVFinder <.pdb> -s <real>
 parKVFinder <.pdb> --step <real>
 ```
 
-* -i, --probe_in \<real\>: Define probe in size.
+* `-i <real>` or `--probe_in <real>`: Define probe in size.
 
 ```bash
 # Usage 
@@ -314,7 +315,7 @@ parKVFinder <.pdb> --probe_in <real>
 ```
 _Default:_ `1.4`.
 
-* -o, --probe_out \<real\>: Define probe out size.
+* `-o <real>` or `--probe_out <real>`: Define probe out size.
 
 ```bash
 # Usage 
@@ -323,7 +324,7 @@ parKVFinder <.pdb> --probe_out <real>
 ```
 _Default:_ `4.0`.
 
-* --volume_cutoff \<real\>: Define cavities volume filter.
+* `--volume_cutoff <real>`: Define cavities volume filter.
 
 ```bash
 # Usage 
@@ -331,7 +332,7 @@ parKVFinder <.pdb> --volume_cutoff <real>
 ```
 _Default:_ `5.0`.
   
-* --removal_distance \<real\>: Define removal distance when comparing 
+* `--removal_distance <real>`: Define removal distance when comparing
   probes surfaces.
 
 ```bash
@@ -340,8 +341,9 @@ parKVFinder <.pdb> --removal_distance <real>
 ```
 _Default:_ `2.4`.
 
-* -t, --template: Create a parameter file template (parameters.toml)
-  with defined parameters in the current working directory.
+* `-t` or `--template`: Create a parameter file template
+  (parameters.toml) with defined parameters in the current working
+  directory.
 
 ```bash
 # Usage 
@@ -351,8 +353,8 @@ parKVFinder <.pdb> --template
 
 ### Box adjustment options 
 
-* -B, --box: Define a search box mode where parKVFinder will detect
-  cavities.
+* `-B` or `--box`: Define a search box mode where parKVFinder will
+  detect cavities.
   
 ```bash
 # Usage 
@@ -360,7 +362,7 @@ parKVFinder <.pdb> -B --<method> <file>
 parKVFinder <.pdb> --box --<method> <file>
 ```
 
-* --custom_box \<file\>: Define a custom search box based on a file
+* `--custom_box <file>`: Define a custom search box based on a file
   containing the minimum and maximum cartesian values of each axis in
   angstrom.
 
@@ -381,7 +383,7 @@ Xmin    Xmax    Ymin    Ymax    Zmin    Zmax
 ```
 _Note_: The values are separated by tab.
 
-* --residues_box \<file\>: Automatically set a search box based a file
+* `--residues_box <file>`: Automatically set a search box based a file
   containing a tab-separated list of residues.
 
 ```bash
@@ -401,7 +403,7 @@ resnum1_chain    resnum2_chain    [...]    resnumN_chain
 ```
 _Note_: The values are separated by tab.
   
-* --padding \<real\>: Define residues box padding. Adds a length in each
+* `--padding <real>`: Define residues box padding. Adds a length in each
   box direction.
 
 ```bash
@@ -413,7 +415,7 @@ _Default:_ `3.5`.
 
 ### Surface options
 
-* -S, --surface <enum>: Define a surface representation. Options
+* `-S <enum>` or `--surface <enum>`: Define a surface representation. Options
   include: SAS and VdW. SAS specifies solvent accessible surface. VdW
   specifies van der Waals molecular surface.
 
@@ -426,7 +428,7 @@ _Default:_ `VdW`.
 
 ### Ligand options 
 
-* -L, --ligand \<.pdb\>: Define path to ligand PDB file. 
+* `-L <.pdb>` or `--ligand <.pdb>`: Define path to ligand PDB file.
 
 ```bash
 # Usage 
@@ -434,7 +436,7 @@ parKVFinder <.pdb> -L <.pdb>
 parKVFinder <.pdb> --ligand <.pdb>
 ```
 
-* --ligand_cutoff \<real\>: Define ligand radius distance cutoff.
+* `--ligand_cutoff <real>`: Define ligand radius distance cutoff.
 ```bash
 # Usage 
 parKVFinder <.pdb> -L <.pdb> --ligand_cutoff <real>
