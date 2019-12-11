@@ -260,6 +260,33 @@ parKVFinder <.pdb> --dictionary <file>
 _Default:_ dictionary file in parKVFinder directory (KVFinder_PATH
 location).
 
+The dictionary file contains the Van der Waals radii for atoms of the
+recognized residues. This file has a mandatory format:
+
+```
+---------------------------------------------------------------------
+# This is a comment line
+
+#>RES (residue name in 3 letter code)
+#Atom_name\t\tAtom_radius
+
+>ALA
+N       1.8240
+H       0.6000
+HB1     1.4870
+
+>ARG
+CB      1.9080
+HB2     1.4870
+2HB     1.4870
+
+>GEN
+AC      2.00
+AG      1.72
+AL      2.00
+---------------------------------------------------------------------
+```
+
 * `-r` or `--resolution`: Define resolution mode. Options include: Off,
   Low, Medium and High.
 
@@ -271,44 +298,86 @@ parKVFinder <.pdb> --resolution <enum>
 _Default:_ `Low`.
 
 * -s, --step \<real\>: Define step size (grid spacing).
-  - Usage:
-  - Default:
+
+```bash
+# Usage 
+parKVFinder <.pdb> -s <real>
+parKVFinder <.pdb> --step <real>
+```
 
 * -i, --probe_in \<real\>: Define probe in size.
-  - Usage:
-  - Default: 
+
+```bash
+# Usage 
+parKVFinder <.pdb> -i <real>
+parKVFinder <.pdb> --probe_in <real>
+```
+_Default:_ `1.4`.
 
 * -o, --probe_out \<real\>: Define probe out size.
-  - Usage:
-  - Default: 
+
+```bash
+# Usage 
+parKVFinder <.pdb> -o <real>
+parKVFinder <.pdb> --probe_out <real>
+```
+_Default:_ `4.0`.
 
 * --volume_cutoff \<real\>: Define cavities volume filter.
-  - Usage:
-  - Default:
+
+```bash
+# Usage 
+parKVFinder <.pdb> --volume_cutoff <real>
+```
+_Default:_ `5.0`.
   
 * --removal_distance \<real\>: Define removal distance when comparing 
   probes surfaces.
-  - Usage:
-  - Default:
+
+```bash
+# Usage 
+parKVFinder <.pdb> --removal_distance <real>
+```
+_Default:_ `2.4`.
 
 * -t, --template: Create a parameter file template (parameters.toml)
-  with defined parameters in current working directory.
-  - Usage:
+  with defined parameters in the current working directory.
+
+```bash
+# Usage 
+parKVFinder <.pdb> -t
+parKVFinder <.pdb> --template
+```
 
 ### Box adjustment options 
 
 * -B, --box: Define a search box mode where parKVFinder will detect
   cavities.
-  - Usage:
   
+```bash
+# Usage 
+parKVFinder <.pdb> -B --<method> <file>
+parKVFinder <.pdb> --box --<method> <file>
+```
+
 * --custom_box \<file\>: Define a custom search box based on a file
   containing the minimum and maximum cartesian values of each axis in
   angstrom.
-  - Usage:
-  
+
+```bash
+# Usage 
+parKVFinder <.pdb> -B --custom_box <file>
+parKVFinder <.pdb> --box --custom_box <file>
+```
+
 * --residues_box \<file\>: Automatically set a search box based a file
   containing a tab-separated list of residues.
-  - Usage:
+
+```bash
+# Usage 
+parKVFinder <.pdb> -B --residues_box <file>
+parKVFinder <.pdb> --box --residues_box <file>
+```
   
 * --padding \<real\>: Define residues box padding. Adds a length in each
   box direction.
