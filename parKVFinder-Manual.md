@@ -237,7 +237,7 @@ List of options:
 ```bash 
 parKVFinder -d <file> 
 parKVFinder --dictionary <file>
-``
+```
 _Default:_ dictionary in parKVFinder directory (KVFinder_PATH location).
 
 * `-r` or `--resolution`: Define resolution mode. Options include: Off,
