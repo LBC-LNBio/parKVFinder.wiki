@@ -90,7 +90,7 @@ Van der Waals radii for atoms of the recognized residues. This file has
 a mandatory format: 
 
 ```
----------------------------------------------------------------------
+--------------------------------------------------------------------------------
 # This is a comment line
 
 #>RES (residue name in 3 letter code)
@@ -110,7 +110,7 @@ HB2     1.4870
 AC      2.00
 AG      1.72
 AL      2.00
----------------------------------------------------------------------
+--------------------------------------------------------------------------------
 ```
 
 **Output Directory:** Path to a specific output directory where all
@@ -261,10 +261,10 @@ _Default:_ dictionary file in parKVFinder directory (KVFinder_PATH
 location).
 
 The dictionary file contains the Van der Waals radii for atoms of the
-recognized residues. This file has a mandatory format:
+recognized residues. This file has a required format:
 
 ```
----------------------------------------------------------------------
+--------------------------------------------------------------------------------
 # This is a comment line
 
 #>RES (residue name in 3 letter code)
@@ -284,7 +284,7 @@ HB2     1.4870
 AC      2.00
 AG      1.72
 AL      2.00
----------------------------------------------------------------------
+--------------------------------------------------------------------------------
 ```
 
 * `-r` or `--resolution`: Define resolution mode. Options include: Off,
@@ -372,12 +372,12 @@ parKVFinder <.pdb> --box --custom_box <file>
 
 The file must contain the minimum and maximum cartesian values of each
 axis in the following order: Xmin, Xmax, Ymin, Ymax, Zmin and Zmax. This
-file has a mandatory format:
+file has a required format:
 
 ```
----------------------------------------------------------------------
+--------------------------------------------------------------------------------
 Xmin    Xmax    Ymin    Ymax    Zmin    Zmax
----------------------------------------------------------------------
+--------------------------------------------------------------------------------
 ```
 _Note_: The values are separated by tab.
 
@@ -392,12 +392,12 @@ parKVFinder <.pdb> --box --residues_box <file>
   
 The file must contain a list of residues, in which we specify the
 residues as the residues number and chain identifier separated by an
-underscore character (_). This file has a mandatory format:
+underscore character (_). This file has a required format:
 
 ```
----------------------------------------------------------------------
+--------------------------------------------------------------------------------
 resnum1_chain    resnum2_chain    [...]    resnumN_chain
----------------------------------------------------------------------
+--------------------------------------------------------------------------------
 ```
 _Note_: The values are separated by tab.
   
