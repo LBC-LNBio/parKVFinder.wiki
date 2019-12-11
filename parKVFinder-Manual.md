@@ -370,6 +370,17 @@ parKVFinder <.pdb> -B --custom_box <file>
 parKVFinder <.pdb> --box --custom_box <file>
 ```
 
+The file must contain the minimum and maximum cartesian values of each
+axis in the following order: Xmin, Xmax, Ymin, Ymax, Zmin and Zmax. This
+file has a mandatory format:
+
+```
+---------------------------------------------------------------------
+Xmin    Xmax    Ymin    Ymax    Zmin    Zmax
+---------------------------------------------------------------------
+```
+_Note_: The values are separated by tab.
+
 * --residues_box \<file\>: Automatically set a search box based a file
   containing a tab-separated list of residues.
 
@@ -378,6 +389,17 @@ parKVFinder <.pdb> --box --custom_box <file>
 parKVFinder <.pdb> -B --residues_box <file>
 parKVFinder <.pdb> --box --residues_box <file>
 ```
+  
+The file must contain a list of residues, in which we specify the
+residues as the residues number and chain identifier separated by an
+underscore character (_). This file has a mandatory format:
+
+```
+---------------------------------------------------------------------
+resnum1_chain    resnum2_chain    [...]    resnumN_chain
+---------------------------------------------------------------------
+```
+_Note_: The values are separated by tab.
   
 * --padding \<real\>: Define residues box padding. Adds a length in each
   box direction.
