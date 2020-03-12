@@ -10,18 +10,21 @@ The software is licensed under the terms
 
 parKVFinder and PyMOL parKVFinder Tools was developed by:
 
-- \<author 1\> (\<e-mail 1\>)
+- João Victor da Silva Guerra
+- Helder Veras Filho
+- Leandro Oliveira Bortot
+- Rodrigo V Honorato
+- Felipe AN Ferraz
+- José Geraldo de Carvalho Pereira
+- Paulo Sergio Lopes de Oliveira
 
-- \<author 2\> (\<e-mail 2\>)
+Brazilian Center for Research in Energy and Materials -
+[CNPEM](https://cnpem.br)
 
-- ...
-
-- \<author N\> (\<e-mail N\>) 
-
-
-\<Institution\> (\<website\>).
+Brazilian Biosciences National Laboratory - [LNBio](https://lnbio.cnpem.br/)
 
 If you have any further questions, inquires or if you wish to contribute
-to parKVFinder project, please contact us at \<e-mail\>.
+to parKVFinder project, please contact us at
+paulo.oliveira@lnbio.cnpem.br.
 
 ---
