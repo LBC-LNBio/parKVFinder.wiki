@@ -13,8 +13,8 @@ parKVFinder and PyMOL parKVFinder Tools was developed by:
 - João Victor da Silva Guerra
 - Helder Veras Filho
 - Leandro Oliveira Bortot
-- Rodrigo V Honorato
-- Felipe AN Ferraz
+- Rodrigo Vargas Honorato
+- Felipe Augusto Nunes Ferraz
 - José Geraldo de Carvalho Pereira
 - Paulo Sergio Lopes de Oliveira
 
