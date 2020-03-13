@@ -58,7 +58,7 @@ volumes than this limit. Useful to exclude uninteresting cavities from
 results.
 
 **Removal Distance:** Defines a distance to be removed from the cavity
-ceiling. This length is converted to grid units by dividing it by grid
+boundary. This length is converted to grid units by dividing it by grid
 spacing.
 
 **Step Size:** Directly defines the grid spacing used in parKVFinder

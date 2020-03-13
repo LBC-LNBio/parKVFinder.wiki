@@ -52,17 +52,17 @@ list to highlight the residues around the cavities on a new object named
 
 ![](img/results_tab_2.png)
 
-#### Changing cavity ceiling
+#### Changing cavity boundary
 
 parKVFinder is all about parameter customization. One of parKVFinder's
-most powerful assets is the ability to manually set the cavity ceiling.
+most powerful assets is the ability to manually set the cavity boundary.
 parKVFinder works with a double probe system. A smaller probe, called
 Probe In, and a bigger one, called Probe Out, that defines two molecular
 surfaces with different molecular accessibility. The space left between
 these surfaces is considered cavities.
 
 Let’s show the effect of varying **Probe Out** and **Removal
-Distance** on the cavity ceiling.
+Distance** on the cavity boundary.
 
 First, we should copy the adenosine to a new object using the following
 PyMOL commands:
@@ -75,7 +75,7 @@ delete sele
 ```
 
 Also, copy the adenosine cavity (KAF) to a new object (adnsite) to
-compare the cavity ceiling from the previous execution.
+compare the cavity boundary from the previous execution.
 
 ```
 # Copy adenosine cavity
@@ -98,7 +98,7 @@ enable (adnsite, adenosine)
 ##### Adjusting Probe Out
 
 As mentioned above, adjusting the Probe Out size changes the level of
-the cavity ceiling. So let’s go back on the **Main** tab and change the
+the cavity boundary. So let’s go back on the **Main** tab and change the
 **Probe Out** size to 8.0 Å. Run parKVFinder again.
 
 ![](img/pymol_viewer_3.png)
@@ -123,14 +123,14 @@ enable (adenosine, adnsite, adnsitePO)
 ![](img/pymol_viewer_4.png)
 
 Note that the adenosine cavity detected with the 4 Å Probe Out (magenta)
-has a lower ceiling than that detected with the 8 Å probe (white).
-Therefore, by increasing the size of the Probe Out, the cavity ceiling
+has a lower boundary than that detected with the 8 Å probe (white).
+Therefore, by increasing the size of the Probe Out, the cavity boundary
 is also raised.
 
 ##### Adjusting Removal Distance
 
 Besides adjusting the Probe Out size, we can also adjust the Removal
-Distance to change the cavity ceiling. So let's go back to the **Main**
+Distance to change the cavity boundary. So let's go back to the **Main**
 tab and change the **Removal Distance** to 1.2 Å and the size of **Probe
 Out** back to 4.0 Å. Run parKVFinder again.
 
@@ -156,11 +156,11 @@ enable (adenosine, adnsite, adnsiteRD)
 ![](img/pymol_viewer_6.png)
 
 Note that the adenosine cavity detected with the 2.4 Å Removal Distance
-(magenta) has a lower ceiling than that detected with the 1.2 Å (white).
-Therefore, by decreasing the Removal Distance, the cavity ceiling is
+(magenta) has a lower boundary than that detected with the 1.2 Å (white).
+Therefore, by decreasing the Removal Distance, the cavity boundary is
 also raised.
 
-Furthermore, changing the cavity ceiling by varying Probe Out and
+Furthermore, changing the cavity boundary by varying Probe Out and
 Removal Distance also affects cavity segregation.
 
 _Note_: Usually the Removal Distance adjustment is less time consuming
