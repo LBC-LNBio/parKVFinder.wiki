@@ -11,7 +11,7 @@ The software is licensed under the terms
 parKVFinder and PyMOL parKVFinder Tools was developed by:
 
 - João Victor da Silva Guerra
-- Helder Veras Filho
+- Helder Veras Ribeiro Filho
 - Leandro Oliveira Bortot
 - Rodrigo Vargas Honorato
 - José Geraldo de Carvalho Pereira

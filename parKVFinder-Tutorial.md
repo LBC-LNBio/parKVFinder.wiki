@@ -377,7 +377,8 @@ So let's repeat the previous analysis, but changing **Probe Out** and
 **Volume Cutoff** parameters.
 
 ```bash
-/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb --probe_out 8.0 --volume_cutoff 100.0
+/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb --probe_out 8.0 
+--volume_cutoff 100.0
 [PID 12089] Running parKVFinder for: /home/user/parKVFinder/input/1FMO.pdb
 done!
 Elapsed time: 1.99 seconds
@@ -388,7 +389,8 @@ Elapsed time: 1.99 seconds
 If we set the verbose flag, extra information will be printed in stdout.
 
 ```bash
-/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb --probe_out 8.0 --volume_cutoff 100.0 --verbose
+/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb --probe_out 8.0 
+--volume_cutoff 100.0 --verbose
 [PID 12198] Running parKVFinder for: /home/user/parKVFinder/input/1FMO.pdb
 > Setting 'dictionary_name' to default file: /home/user/parKVFinder/dictionary
 > Setting 'probe_in' to default value: 1.40
@@ -448,7 +450,8 @@ residues with a default padding, which can be changed using the
 `--padding <real>` option.
 
 ```bash
-/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb -B --residues_box input/1FMO.residues.KVFinder.in
+/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb -B --residues_box 
+input/1FMO.residues.KVFinder.in
 [PID 15230] Running parKVFinder for: /home/user/parKVFinder/input/1FMO.pdb
 done!
 Elapsed time: 0.27 seconds
@@ -477,7 +480,8 @@ So let's run parKVFinder for the 1FMO protein using a custom box based
 on this set of coordinates.
 
 ```bash
-/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb -B --custom_box input/1FMO.box.KVFinder.in
+/home/user/parKVFinder$ parKVFinder$ parKVFinder input/1FMO.pdb -B --custom_box 
+input/1FMO.box.KVFinder.in
 [PID 16070] Running parKVFinder for: /home/user/parKVFinder/input/1FMO.pdb
 done!
 Elapsed time: 0.42 seconds
