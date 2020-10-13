@@ -64,13 +64,25 @@ $ conda install -c schrodinger pymol
 $ pymol
 ```
 
+***
+
 macOS
 -----
 
-In macOS, PyMOL requires XQuartz installation.
+In macOS, install PyMol via Homebrew or Macport 
+
+## via [_MacPorts_](https://www.macports.org/)
+
+```bash
+$ sudo port install pymol py-pmw py-toml py-future
+```
+
+## via [_Homebrew_](https://formulae.brew.sh/cask/xquartz) 
+
+PyMOL requires XQuartz installation.
 
 Install Xquartz via
-[_Homebrew_](https://formulae.brew.sh/cask/xquartz).
+
 ```bash 
 $ brew cask install xquartz
 ```
