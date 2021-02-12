@@ -64,9 +64,10 @@ $ conda install -c schrodinger pymol
 $ pymol
 ```
 
+***
+
 macOS
 -----
- 
 
 An XQuartz installer is provided [here](https://www.xquartz.org/).
 
