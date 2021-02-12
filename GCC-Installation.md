@@ -86,6 +86,8 @@ $ brew install gcc@7
 $ brew install gcc@8
 # GCC version 9
 $ brew install gcc@9
+# GCC version 10
+$ brew install gcc@10
 ```
 
 Then, there are two possible paths to prepare GCC to compile the

@@ -8,7 +8,7 @@ The software is licensed under the terms
   PARTICULAR PURPOSE. See the GNU General Public License for more
   details.
 
-parKVFinder and PyMOL parKVFinder Tools was developed by:
+parKVFinder, parKVFinder-win, PyMOL2 parKVFinder Tools and PyMOL parKVFinder Tools was developed by:
 
 - João Victor da Silva Guerra
 - Helder Veras Ribeiro Filho
