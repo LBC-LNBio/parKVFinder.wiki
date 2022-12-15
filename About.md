@@ -29,6 +29,10 @@ Computational Biology Laboratory ([LBC](https://github.com/LBC-LNBio)), Brazilia
 If you have any further questions, inquires or if you wish to contribute
 to parKVFinder project, please contact us at joao.guerra@lnbio.cnpem.br and paulo.oliveira@lnbio.cnpem.br.
 
+## Citing parKVFinder
+
+João Victor da Silva Guerra, Helder Veras Ribeiro Filho, Leandro Oliveira Bortot, Rodrigo Vargas Honorato, José Geraldo de Carvalho Pereira, Paulo Sergio Lopes de Oliveira, ParKVFinder: A thread-level parallel approach in biomolecular cavity detection, SoftwareX, 2020, [https://doi.org/10.1016/j.softx.2020.100606](https://doi.org/10.1016/j.softx.2020.100606).
+
 ## Funding
 
 This work was supported by the Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP) [Grant Number 2018/00629-0], Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) [Grant Number 350244/2020-0], and Brazilian Center for Research in Energy and Materials (CNPEM).
